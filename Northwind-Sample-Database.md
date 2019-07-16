@@ -19,44 +19,44 @@ You can download the Northwind database that is compatible with YugaByte DB from
 
 Next run the ysqlsh command to enter the PostgreSQL shell.
 
-$ ./bin/ysqlsh  --echo-queries
+```$ ./bin/ysqlsh  --echo-queries
 
 ysqlsh (11.2)
 Type "help" for help.
 
-postgres=# 
+postgres=#```
 
 ## Create the Northwind Database
 
-CREATE DATABASE northwind;
+```CREATE DATABASE northwind;```
 
 Confirm we have the Northwind database by listing out the databases on our cluster.
 
-postgres=# \l
+```postgres=# \l```
 
 Switch to the Northwind database.
 
-postgres=# \c northwind
+```postgres=# \c northwind
 You are now connected to database "northwind" as user "postgres".
-northwind=# 
+northwind=# ```
 
 ## Build the Northwind Tables and Objects
 
-northwind=# \i /Users/yugabyte/northwind_ddl.sql
+```northwind=# \i /Users/yugabyte/northwind_ddl.sql```
 
 We can verify that all 14 of our tables have been created by executing:
 
-northwind=# \d
+```northwind=# \d```
 
 ## Load Sample Data into Northwind
 
 Next, let’s load our database with sample data.
 
-northwind=# \i /Users/yugabyte/northwind_data.sql
+```northwind=# \i /Users/yugabyte/northwind_data.sql```
 
 Let’s do a simple SELECT to pull data from the customers table to verify we now have some data to play with.
 
-northwind=# SELECT * FROM customers LIMIT 2;
+```northwind=# SELECT * FROM customers LIMIT 2;```
 
 ## Explore Northwind
  
@@ -66,12 +66,13 @@ The dataset consists of 14 tables and the table relationships are showcased in t
 
 The dataset contains the following:
 
-Suppliers: Suppliers and vendors of Northwind
-Customers: Customers who buy products from Northwind
-Employees: Employee details of Northwind traders
-Products: Product information
-Shippers: The details of the shippers who ship the products from the traders to the end-customers
-Orders and Order_Details: Sales Order transactions taking place between the customers & the company
+* **Suppliers:** Suppliers and vendors of Northwind
+* **Customers:** Customers who buy products from Northwind
+* **Employees: **Employee details of Northwind traders
+* **Products:** Product information
+* **Shippers:** The details of the shippers who ship the products from the traders to the end-customers
+* **Orders** and **Order_Details:** Sales Order transactions taking place between the customers & the company
+
 That’s it! Using the command line or your favorite PostgreSQL development or administration tool, you are now ready to start exploring the Northwind database and YugaByte DB features.
 
 
