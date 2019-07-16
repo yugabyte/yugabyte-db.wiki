@@ -1,4 +1,4 @@
-Welcome to the yugabyte-db wiki!
+Welcome!
 
 Look for technical resources to be added here on a weekly basis.
 
