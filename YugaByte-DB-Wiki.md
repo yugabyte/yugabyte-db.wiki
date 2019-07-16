@@ -2,10 +2,14 @@ Welcome!
 
 Look for technical resources to be added here on a weekly basis.
 
-## YugaByte DB / PostgreSQL-Compatible Sample Databases
+## PostgreSQL-Compatible Sample Databases for YugaByte DB
+A catalog of sample databases that are PostgreSQL & YugaByte DB compatible.
+
 * [Northwind](https://github.com/YugaByte/yugabyte-db/wiki/Northwind-Sample-Database)
 
-## YugaByte DB / PostgreSQL-Compatible Tutorial
+## Tutorial
+Learn YugaByte DB basic and advanced features using PostgreSQL commands, features and exercises.
+
 * Prerequisites
 * Fundamentals
 * JOINs
