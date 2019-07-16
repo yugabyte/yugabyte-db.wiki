@@ -50,7 +50,6 @@ northwind=#
 ```
 northwind=# \i /Users/yugabyte/northwind_ddl.sql
 ```
-
 We can verify that all 14 of our tables have been created by executing:
 
 ```
