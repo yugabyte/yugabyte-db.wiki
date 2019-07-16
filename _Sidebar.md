@@ -2,5 +2,5 @@
 
 * **[Home](https://github.com/YugaByte/yugabyte-db/wiki/YugaByte-DB-Wiki)**
 * **[Sample DBs](https://github.com/YugaByte/yugabyte-db/wiki/YugaByte-DB-Wiki#postgresql-compatible-sample-databases-for-yugabyte-db)**
-* **[Tutorials](https://github.com/YugaByte/yugabyte-db/wiki/YugaByte-DB-Wiki#ysql-tutorial)**
+* **[YSQL Tutorials](https://github.com/YugaByte/yugabyte-db/wiki/YugaByte-DB-Wiki#ysql-tutorial)**
 * **[PostgreSQL Compatibility](https://github.com/YugaByte/yugabyte-db/wiki/YugaByte-DB-Wiki#postgresql-compatibility-comparisons)**
