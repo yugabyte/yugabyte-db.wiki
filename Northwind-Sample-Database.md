@@ -80,7 +80,7 @@ The dataset contains the following:
 
 * **Suppliers:** Suppliers and vendors of Northwind
 * **Customers:** Customers who buy products from Northwind
-* **Employees: **Employee details of Northwind traders
+* **Employees:** Employee details of Northwind traders
 * **Products:** Product information
 * **Shippers:** The details of the shippers who ship the products from the traders to the end-customers
 * **Orders** and **Order_Details:** Sales Order transactions taking place between the customers & the company
