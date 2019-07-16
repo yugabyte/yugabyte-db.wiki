@@ -74,7 +74,7 @@ northwind=# SELECT * FROM customers LIMIT 2;
  
 The dataset consists of 14 tables and the table relationships are showcased in the entity relationship diagram below:
 
-![](https://documentation.red-gate.com/download/attachments/49646072/ERDiagramNorthwind.png =250x)
+![](https://static.packt-cdn.com/products/9781782170907/graphics/0907EN_02_09.jpg)
 
 The dataset contains the following:
 
