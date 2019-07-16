@@ -19,8 +19,7 @@ You can download the Northwind database that is compatible with YugaByte DB from
 
 Next run the ysqlsh command to enter the PostgreSQL shell.
 
-```
-$ ./bin/ysqlsh  --echo-queries
+```$ ./bin/ysqlsh  --echo-queries
 
 ysqlsh (11.2)
 Type "help" for help.
