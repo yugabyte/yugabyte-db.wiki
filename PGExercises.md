@@ -10,86 +10,57 @@ The latest instructions on how to get up and running are on our Quickstart page 
 
 https://docs.yugabyte.com/latest/quick-start/
 
-## Download Northwind
+### ## Download and Install the PGExercises Database
+### Download the PGExercises Scripts
+You can download the PGExercises database that is compatible with YugaByte DB from our GitHub repo. The two files are:
 
-You can download the Northwind database that is compatible with YugaByte DB from our GitHub repo. Here’s the two files you’ll need:
+* [clubdata_ddl.sql](https://raw.githubusercontent.com/YugaByte/yugabyte-db/master/sample/clubdata_ddl.sql) which creates tables and other database objects
+* [clubdata_data.sql](https://raw.githubusercontent.com/YugaByte/yugabyte-db/master/sample/clubdata_data.sql) which loads the sample data into the exercises database
 
-* [northwind_ddl.sql](https://raw.githubusercontent.com/YugaByte/yugabyte-db/master/sample/northwind_ddl.sql) which creates tables and other database objects
-* [northwind_data.sql](https://raw.githubusercontent.com/YugaByte/yugabyte-db/master/sample/northwind_data.sql) which loads the sample data into Northwind
+### Create the Exercises Database
+```CREATE DATABASE exercises;
 
-## Enter the YSQL shell
+Let’s confirm we have the exercises database by listing out the databases on our cluster.
 
-Next run the ysqlsh command to enter the PostgreSQL shell.
+```postgres=# \l
 
-```$ ./bin/ysqlsh  --echo-queries
-ysqlsh (11.2)
-Type "help" for help.
-postgres=#
-```
+Switch to the exercises database.
 
-## Create the Northwind Database
+```postgres=# \c exercises
+```You are now connected to database "exercises" as user "postgres".
+```exercises=#
 
-```
-CREATE DATABASE northwind;
-```
+### Build the Exercises Tables and Objects
 
-Confirm we have the Northwind database by listing out the databases on our cluster.
+```exercises=# \i /Users/yugabyte/clubdata_ddl.sql
 
-```
-postgres=# \l
-```
+We can verify that all 3 of our tables have been created by executing:
 
-Switch to the Northwind database.
+```exercises=# \d
 
-```
-postgres=# \c northwind
-You are now connected to database "northwind" as user "postgres".
-northwind=# 
-```
-
-## Build the Northwind Tables and Objects
-
-```
-northwind=# \i /Users/yugabyte/northwind_ddl.sql
-```
-We can verify that all 14 of our tables have been created by executing:
-
-```
-northwind=# \d
-```
-
-## Load Sample Data into Northwind
-
+### Load Sample Data into Exercises
 Next, let’s load our database with sample data.
 
-```
-northwind=# \i /Users/yugabyte/northwind_data.sql
-```
+```exercises=# \i /Users/yugabyte/clubdata_data.sql
 
-Let’s do a simple SELECT to pull data from the customers table to verify we now have some data to play with.
+Let’s do a simple SELECT to pull data from the bookings table to verify we now have some data to play with.
 
-```
-northwind=# SELECT * FROM customers LIMIT 2;
-```
+```exercises=# SELECT * FROM bookings LIMIT 5;
 
-## Explore Northwind
- 
-The dataset consists of 14 tables and the table relationships are showcased in the entity relationship diagram below:
+## Try the PGExercises Tutorial
+That’s it! You are ready to start working through the PGExercises tutorial with YugaByte DB as the backend. PGExercises is made up of 81 exercises and broken into the following major sections:
 
-![](https://static.packt-cdn.com/products/9781782170907/graphics/0907EN_02_09.jpg)
+* [Simple SQL Queries](https://pgexercises.com/questions/basic/)
+* [JOINs and Subqueries](https://pgexercises.com/questions/joins/)
+* [Modifying Data](https://pgexercises.com/questions/updates/)
+* [Aggregation](https://pgexercises.com/questions/aggregates/)
+* [Working with Timestamps](https://pgexercises.com/questions/date/)
+* [String Operations](https://pgexercises.com/questions/string/)
+* [Recursive Queries](https://pgexercises.com/questions/recursive/)
 
-The dataset contains the following:
+Note that all of the exercises on the site will work with YugaByte DB with the exception of the following:
 
-* **Suppliers:** Suppliers and vendors of Northwind
-* **Customers:** Customers who buy products from Northwind
-* **Employees:** Employee details of Northwind traders
-* **Products:** Product information
-* **Shippers:** The details of the shippers who ship the products from the traders to the end-customers
-* **Orders** and **Order_Details:** Sales Order transactions taking place between the customers & the company
-
-That’s it! Using the command line or your favorite PostgreSQL development or administration tool, you are now ready to start exploring the Northwind database and YugaByte DB features.
-
-
-
-
-
+* [This JOIN example](https://pgexercises.com/questions/joins/simplejoin2.html) has a bug and won’t return the correct row numbers. The GitHub issue can be tracked [here.](https://github.com/YugaByte/yugabyte-db/issues/1827)
+* In this [string operation exercise](https://pgexercises.com/questions/string/reg.html) you might notice that our sort order will be different. This is because we hash partition our data. As a result, row ordering is expected to be different.
+* In the [calculated UPDATE example](https://pgexercises.com/questions/updates/updatecalculated.html), you will get an error because “FROM clause in UPDATE” is not yet supported. You can track the issue on GitHub [here.](https://github.com/YugaByte/yugabyte-db/issues/738)
+* The exercise which demonstrates a [DELETE based on a subquery](https://pgexercises.com/questions/updates/deletewh2.html) will return an error. You can track the resolution of this issue on GitHub [here.](https://github.com/YugaByte/yugabyte-db/issues/1828)
