@@ -18,34 +18,48 @@ You can download the PGExercises database that is compatible with YugaByte DB fr
 * [clubdata_data.sql](https://raw.githubusercontent.com/YugaByte/yugabyte-db/master/sample/clubdata_data.sql) which loads the sample data into the exercises database
 
 ### Create the Exercises Database
-```CREATE DATABASE exercises;```
+```
+CREATE DATABASE exercises;
+```
 
 Let’s confirm we have the exercises database by listing out the databases on our cluster.
 
-```postgres=# \l
+```
+postgres=# \l
+```
 
 Switch to the exercises database.
 
-```postgres=# \c exercises
-```You are now connected to database "exercises" as user "postgres".
-```exercises=#
+```
+postgres=# \c exercises
+You are now connected to database "exercises" as user "postgres".
+exercises=#
+```
 
 ### Build the Exercises Tables and Objects
 
-```exercises=# \i /Users/yugabyte/clubdata_ddl.sql
+```
+exercises=# \i /Users/yugabyte/clubdata_ddl.sql
+```
 
 We can verify that all 3 of our tables have been created by executing:
 
-```exercises=# \d
+```
+exercises=# \d
+```
 
 ### Load Sample Data into Exercises
 Next, let’s load our database with sample data.
 
-```exercises=# \i /Users/yugabyte/clubdata_data.sql
+```
+exercises=# \i /Users/yugabyte/clubdata_data.sql
+```
 
 Let’s do a simple SELECT to pull data from the bookings table to verify we now have some data to play with.
 
-```exercises=# SELECT * FROM bookings LIMIT 5;
+```
+exercises=# SELECT * FROM bookings LIMIT 5;
+```
 
 ## Try the PGExercises Tutorial
 That’s it! You are ready to start working through the PGExercises tutorial with YugaByte DB as the backend. PGExercises is made up of 81 exercises and broken into the following major sections:
