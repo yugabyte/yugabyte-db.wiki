@@ -18,7 +18,7 @@ You can download the PGExercises database that is compatible with YugaByte DB fr
 * [clubdata_data.sql](https://raw.githubusercontent.com/YugaByte/yugabyte-db/master/sample/clubdata_data.sql) which loads the sample data into the exercises database
 
 ### Create the Exercises Database
-```CREATE DATABASE exercises;
+```CREATE DATABASE exercises;```
 
 Let’s confirm we have the exercises database by listing out the databases on our cluster.
 
