@@ -11,11 +11,15 @@ https://docs.yugabyte.com/latest/quick-start/
 
 <strong>Note:</strong> Due to the hardware limitations of my laptop and size of the scripts, I temporarily bumped up the available memory accessible to YugaByte by adding the above <code>tserver_flags</code> argument. Depending on your setup, you might need to bump it up as well if you see errors like the one below while executing the database scripts. For example:
 
-<code>Service unavailable (yb/tserver/tablet_service.cc:239): Soft memory limit exceeded (at 96.13% of capacity)]</code>
+```
+Service unavailable (yb/tserver/tablet_service.cc:239): Soft memory limit exceeded (at 96.13% of capacity)]
+```
 
 If you see the above error, try:
 
-<code>$ ./bin/yb-ctl --rf 3 create --tserver_flags "memory_limit_hard_bytes=6442450944”</code>
+```
+$ ./bin/yb-ctl --rf 3 create --tserver_flags "memory_limit_hard_bytes=6442450944”</code>
+```
 
 <h2 style="text-align: left;">Download and Install the SportsDB Database</h2>
 <h3>Download the SportsDB Scripts</h3>
@@ -30,48 +34,67 @@ You can download the SportsDB database that is compatible with YugaByte DB from 
 </ul>
 We’ve purposely broken up what would otherwise be a very large script. By breaking it up into building blocks, it’ll be easier to see what YugaByteDB is doing and spot any problems (if you encounter them) a lot easier.
 <h3>Create the SportsDB Database</h3>
-<code>CREATE DATABASE sportsdb;</code>
+
+```CREATE DATABASE sportsdb;
+```
 
 
 Let’s confirm we have the sportsdb database by listing out the databases on our cluster.
 
-<code>postgres=# \l</code>
-
-<img class="size-full wp-image-1158 aligncenter" src="https://blog.yugabyte.com/wp-content/uploads/2019/07/sportsdb-distrbutedsql-postgresql-04.png" alt="" width="974" height="283" />
+```
+postgres=# \l
+```
 
 Switch to the <em>sportsdb</em> database.
 
-<code>postgres=# \c sportsdb
+```
+postgres=# \c sportsdb
 You are now connected to database "sportsdb" as user "postgres".
-sportsdb=#</code>
+sportsdb=#
+```
 <h3>Build the SportsDB Tables and Sequences</h3>
-<code>sportsdb=# \i /Users/yugabyte/sportsdb_tables.sql</code>
+
+```
+sportsdb=# \i /Users/yugabyte/sportsdb_tables.sql
+```
 
 We can verify that all 203 tables and sequences have been created by executing:
 
-<code>sportsdb=# \d</code>
+```
+sportsdb=# \d
+```
 <h3><img class="size-full wp-image-1157 aligncenter" src="https://blog.yugabyte.com/wp-content/uploads/2019/07/sportsdb-distrbutedsql-postgresql-05.png" alt="" width="974" height="195" /></h3>
 <h3>Load Sample Data into SportsDB</h3>
 Next, let’s load our database with sample data, ~80k rows.
 
-<code>sportsdb=# \i /Users/yugabyte/sportsdb_inserts.sql</code>
+```
+sportsdb=# \i /Users/yugabyte/sportsdb_inserts.sql
+```
 
 Let’s do a simple SELECT to pull data from the <em>basketball_defensive_stats</em> table to verify we now have some data to play with.
 
-<code>sportsdb=# SELECT * FROM basketball_defensive_stats WHERE steals_total = '5';</code>
+```
+sportsdb=# SELECT * FROM basketball_defensive_stats WHERE steals_total = '5';
+```
 <h3><img class="alignnone size-full wp-image-1156" src="https://blog.yugabyte.com/wp-content/uploads/2019/07/sportsdb-distrbutedsql-postgresql-06.png" alt="" width="974" height="193" /></h3>
 <h3>Create Unique Constraints and Foreign Keys</h3>
 Next, let’s create our unique constraints and foreign keys by executing:
 
-<code>sportsdb=# \i /Users/yugabyte/sportsdb_constraints.sql</code>
+```
+sportsdb=# \i /Users/yugabyte/sportsdb_constraints.sql
+```
 
 and
 
-<code>sportsdb=# \i /Users/yugabyte/sportsdb_fks.sql</code>
+```
+sportsdb=# \i /Users/yugabyte/sportsdb_fks.sql
+```
 <h3>Create Indexes</h3>
 Finally, let’s create our indexes by executing:
 
-<code>sportsdb=# \i /Users/yugabyte/sportsdb_indexes.sql</code>
+```
+sportsdb=# \i /Users/yugabyte/sportsdb_indexes.sql
+```
 
 <strong>Note:</strong> If you have worked with the SportDB sample database in the past, you know that the index creation section specifies the use of a BTREE index. YugaByte DB makes use of LSM trees, so we’ve modified the script as such. You can read more about LSM vs BTREE in our post, <a href="https://blog.yugabyte.com/a-busy-developers-guide-to-database-storage-engines-the-basics/">“A Busy Developer’s Guide to Database Storage Engines  -  The Basics.”</a> Even if we had not specified LSM, you would have seen an informational message that advised you that YugaByte DB had made the switch behind the scenes.
 <h2 style="text-align: left;">Explore SportsDB</h2>
