@@ -11,9 +11,11 @@ https://docs.yugabyte.com/latest/quick-start/
 
 <strong>Note:</strong> Due to the hardware limitations of my laptop and size of the scripts, I temporarily bumped up the available memory accessible to YugaByte by adding the above <code>tserver_flags</code> argument. Depending on your setup, you might need to bump it up as well if you see errors like the one below while executing the database scripts. For example:
 
-<code>$ ./bin/yb-ctl --rf 3 create --tserver_flags "memory_limit_hard_bytes=6442450944”</code>
-
 <code>Service unavailable (yb/tserver/tablet_service.cc:239): Soft memory limit exceeded (at 96.13% of capacity)]</code>
+
+If you see the above error, try:
+
+<code>$ ./bin/yb-ctl --rf 3 create --tserver_flags "memory_limit_hard_bytes=6442450944”</code>
 
 <h2 style="text-align: left;">Download and Install the SportsDB Database</h2>
 <h3>Download the SportsDB Scripts</h3>
