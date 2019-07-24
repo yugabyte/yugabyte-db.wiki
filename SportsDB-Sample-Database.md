@@ -35,7 +35,8 @@ You can download the SportsDB database that is compatible with YugaByte DB from 
 We’ve purposely broken up what would otherwise be a very large script. By breaking it up into building blocks, it’ll be easier to see what YugaByteDB is doing and spot any problems (if you encounter them) a lot easier.
 <h3>Create the SportsDB Database</h3>
 
-```CREATE DATABASE sportsdb;
+```
+CREATE DATABASE sportsdb;
 ```
 
 
