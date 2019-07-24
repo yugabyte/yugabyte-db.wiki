@@ -77,7 +77,7 @@ Let’s do a simple SELECT to pull data from the <em>basketball_defensive_stats<
 ```
 sportsdb=# SELECT * FROM basketball_defensive_stats WHERE steals_total = '5';
 ```
-<h3><img class="alignnone size-full wp-image-1156" src="https://blog.yugabyte.com/wp-content/uploads/2019/07/sportsdb-distrbutedsql-postgresql-06.png" alt="" width="974" height="193" /></h3>
+
 <h3>Create Unique Constraints and Foreign Keys</h3>
 Next, let’s create our unique constraints and foreign keys by executing:
 
