@@ -20,6 +20,7 @@ If you see the above error, try:
 <h2 style="text-align: left;">Download and Install the SportsDB Database</h2>
 <h3>Download the SportsDB Scripts</h3>
 You can download the SportsDB database that is compatible with YugaByte DB from our GitHub repo. The five files you’ll need are:
+
 <ul>
  	<li><em>sportsdb_tables.sql</em> which creates tables and sequences</li>
  	<li><em>sportsdb_insterts.sql</em> which loads the sample data into the sportsdb database</li>
@@ -30,6 +31,7 @@ You can download the SportsDB database that is compatible with YugaByte DB from 
 We’ve purposely broken up what would otherwise be a very large script. By breaking it up into building blocks, it’ll be easier to see what YugaByteDB is doing and spot any problems (if you encounter them) a lot easier.
 <h3>Create the SportsDB Database</h3>
 <code>CREATE DATABASE sportsdb;</code>
+
 
 Let’s confirm we have the sportsdb database by listing out the databases on our cluster.
 
