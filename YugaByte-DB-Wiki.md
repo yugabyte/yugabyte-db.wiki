@@ -29,6 +29,6 @@ Learn basic and advanced YugaByte DB SQL development using PostgreSQL commands, 
 * Tips and Tricks
 
 ## PostgreSQL-Compatibility Comparisons
-* PostgreSQL & YugaByte DB
+* [YugaByte DB PostgreSQL Compatibility] (https://github.com/YugaByte/yugabyte-db/wiki/YugaByte-DB-PostgreSQL-Compatibility)
 * YugaByte DB vs CockroachDB
 * YugaByte DB vs Google Spanner
