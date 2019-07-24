@@ -64,7 +64,7 @@ We can verify that all 203 tables and sequences have been created by executing:
 ```
 sportsdb=# \d
 ```
-<h3><img class="size-full wp-image-1157 aligncenter" src="https://blog.yugabyte.com/wp-content/uploads/2019/07/sportsdb-distrbutedsql-postgresql-05.png" alt="" width="974" height="195" /></h3>
+
 <h3>Load Sample Data into SportsDB</h3>
 Next, let’s load our database with sample data, ~80k rows.
 
