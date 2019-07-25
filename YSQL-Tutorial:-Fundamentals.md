@@ -34,4 +34,4 @@ select first_name || '' || last_name as full_name,title from employees;
 SELECT 5 * 3 AS result;
 ```
 
-_**Note:** YugaByte DB version tested in this tutorial - 1.3.0_
+_**Note:** These instructions last tested with YugaByte DB 1.3_
