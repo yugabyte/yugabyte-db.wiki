@@ -1,7 +1,7 @@
 |  **Functional Category** | **Feature** | **YugaByte 1.3** | **Queries** | **Notes** |
 | :---: | :---: | :---: | :---: | :---: |
-|  Fundamentals | SELECT data from one column | Supported | test | test |
-|   | SELECT data from multiple columns | Supported | test | test |
-|   | SELECT data from all columns | Supported | test | test |
-|   | SELECT with an expression | Supported | test | test |
-|   | SELECT with an expression, but without a FROM clause | Supported | test | test |
+|  Fundamentals | SELECT data from one column | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/Fundamentals) |  |
+|   | SELECT data from multiple columns | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/Fundamentals |  |
+|   | SELECT data from all columns | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/Fundamentals |  |
+|   | SELECT with an expression | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/Fundamentals |  |
+|   | SELECT with an expression, but without a FROM clause | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/Fundamentals |  |
