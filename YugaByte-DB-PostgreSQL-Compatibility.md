@@ -2,11 +2,11 @@ The table documents the compatibility of YugaByte DB against a comprehensive lis
 
 |  **Functional Category** | **Feature** | **YugaByte 1.3** | **Queries** | **Notes** |
 | :---: | :---: | :---: | :---: | :---: |
-|  Fundamentals | SELECT data from one column | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/Fundamentals) |  |
-|   | SELECT data from multiple columns | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/Fundamentals) |  |
-|   | SELECT data from all columns | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/Fundamentals) |  |
-|   | SELECT with an expression | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/Fundamentals) |  |
-|   | SELECT with an expression, but without a FROM clause | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/Fundamentals) |  |
+|  Fundamentals | SELECT data from one column | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Fundamentals) |  |
+|   | SELECT data from multiple columns | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Fundamentals) |  |
+|   | SELECT data from all columns | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Fundamentals) |  |
+|   | SELECT with an expression | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Fundamentals) |  |
+|   | SELECT with an expression, but without a FROM clause | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Fundamentals) |  |
 |  |  SELECT with a column alias |  | |  |  |
 || SELECT with a table alias  |  | |  |  |
 ||  SELECT with an ascending ORDER BY |  | |  |  |
