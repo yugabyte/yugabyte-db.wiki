@@ -88,3 +88,5 @@ The dataset contains the following:
 * **Orders** and **Order_Details:** Sales Order transactions taking place between the customers & the company
 
 That’s it! Using the command line or your favorite PostgreSQL development or administration tool, you are now ready to start exploring the Northwind database and YugaByte DB features.
+
+_**Note:** These instructions last tested with YugaByte DB 1.3_
