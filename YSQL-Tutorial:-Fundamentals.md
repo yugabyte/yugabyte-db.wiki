@@ -167,6 +167,8 @@ Query
 
 _Results_
 
+## LIMIT
+
 **SELECT with a LIMIT clause**
 
 ```
@@ -191,6 +193,8 @@ Query
 
 _Results_
 
+## FETCH
+
 **SELECT with FETCH and ORDER BY clauses**
 
 ```
@@ -206,6 +210,8 @@ Query
 ```
 
 _Results_
+
+## IN
 
 **SELECT with an IN clauses**
 
@@ -231,6 +237,8 @@ Query
 
 _Results_
 
+## BETWEEN
+
 **SELECT with BETWEEN**
 
 ```
@@ -246,6 +254,8 @@ Query
 ```
 
 _Results_
+
+## LIKE
 
 **SELECT with a LIKE operator**
 
@@ -278,6 +288,8 @@ Query
 ```
 
 _Results_
+
+## IS NULL
 
 **SELECT with a IS NULL operator**
 
