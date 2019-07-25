@@ -39,4 +39,253 @@ SELECT 5 * 3 AS result;
 ```
 _The query should return 1 row with a result of 15._
 
+**SELECT with a column alias**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with a table alias**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with an ascending ORDER BY**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with an descending ORDER BY**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with a ascending and descending ORDER BYs**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with DISTINCT on one column**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with DISTINCT including multiple columns**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with DISTINCT ON expression**
+
+```
+Query
+```
+
+_Results_
+
+**WHERE clause with an equal = operator**
+
+```
+Query
+```
+
+_Results_
+
+**WHERE clause with an AND operator**
+
+```
+Query
+```
+
+_Results_
+
+**WHERE clause with an OR operator**
+
+```
+Query
+```
+
+_Results_
+
+**WHERE clause with an IN operator**
+
+```
+Query
+```
+
+_Results_
+
+**WHERE clause with a LIKE operator**
+
+```
+Query
+```
+
+_Results_
+
+**WHERE clause with a BETWEEN operator**
+
+```
+Query
+```
+
+_Results_
+
+**WHERE clause with a not equal <> operator**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with a LIMIT clause**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with LIMIT and OFFSET clauses**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with LIMIT and ORDER BY clauses**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with FETCH and ORDER BY clauses**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with FETCH, OFFSET and ORDER BY clauses**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with an IN clauses**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with a NOT IN clause**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with an IN clause in a subquery using CAST**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with BETWEEN**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with NOT BETWEEN**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with a LIKE operator**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with a LIKE operator using  % and _ **
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with a NOT LIKE operator**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with an ILIKE operator**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with a IS NULL operator**
+
+```
+Query
+```
+
+_Results_
+
+**SELECT with a IS NOT NULL operator**
+
+```
+Query
+```
+
+_Results_
+
+
 _**Note:** These instructions last tested with YugaByte DB 1.3_
