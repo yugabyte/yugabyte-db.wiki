@@ -1,5 +1,3 @@
-Welcome!
-
 Look for technical resources to be added here on a weekly basis.
 
 ## PostgreSQL-Compatible Sample Databases for YugaByte DB
