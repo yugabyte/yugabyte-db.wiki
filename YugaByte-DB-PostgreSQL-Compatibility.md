@@ -1,3 +1,6 @@
+.markdown-here-wrapper {
+  font-family: Verdana, sans;
+}
 |  **Functional Category** | **Feature** | **YugaByte 1.3** | **Queries** | **Notes** |
 | :---: | :---: | :---: | :---: | :---: |
 |  Fundamentals | SELECT data from one column | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/Fundamentals) |  |
