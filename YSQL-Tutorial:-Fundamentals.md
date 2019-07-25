@@ -247,7 +247,7 @@ Query
 
 _Results_
 
-**SELECT with a LIKE operator using  % and _ **
+**SELECT with a LIKE operator using  % and \_\ **
 
 ```
 Query
