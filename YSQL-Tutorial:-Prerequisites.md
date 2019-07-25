@@ -1,4 +1,4 @@
-To get started with the YugaByte DB YSQL tutorial you'll need the following prerequisites.
+To get started with the YugaByte DB YSQL tutorial you'll need to complete the prerequisites below.
 
 ## Step 1: Download and Install YugaByte DB
 
