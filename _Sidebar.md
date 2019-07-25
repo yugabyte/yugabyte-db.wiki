@@ -1,6 +1,6 @@
 ## Chat with us on [Slack!](https://www.yugabyte.com/slack)
 
-* **[Home](https://github.com/YugaByte/yugabyte-db/wiki/YugaByte-DB-Wiki)**
+* **[YSQL & PostgreSQL Resources](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-and-PostgreSQL-Compatibility-Resources)**
 * **[Sample DBs](https://github.com/YugaByte/yugabyte-db/wiki/YugaByte-DB-Wiki#postgresql-compatible-sample-databases-for-yugabyte-db)**
 * **[YSQL Tutorials](https://github.com/YugaByte/yugabyte-db/wiki/YugaByte-DB-Wiki#ysql-tutorial)**
 * **[PostgreSQL Compatibility](https://github.com/YugaByte/yugabyte-db/wiki/YugaByte-DB-Wiki#postgresql-compatibility-comparisons)**
