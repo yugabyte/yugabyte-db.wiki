@@ -26,10 +26,10 @@ $ ./bin/yb-ctl --rf 3 create --tserver_flags "memory_limit_hard_bytes=6442450944
 You can download the SportsDB database that is compatible with YugaByte DB from our GitHub repo. The five files you’ll need are:
 
 
-* _[sportsdb_tables.sql]_(https://github.com/YugaByte/yugabyte-db/blob/master/sample/sportsdb_tables.sql) which creates tables and sequences
-* _[sportsdb_inserts.sql]_(https://github.com/YugaByte/yugabyte-db/blob/master/sample/sportsdb_inserts.sql) which loads the sample data into the sportsdb database
-* _[sportsdb_constraints.sql]_(https://github.com/YugaByte/yugabyte-db/blob/master/sample/sportsdb_constraints.sql) which creates unique constraints
-* _[sportsdb_fks.sql]_(https://github.com/YugaByte/yugabyte-db/blob/master/sample/sportsdb_fks.sql) which creates foreign key constraints
+* _[sportsdb_tables.sql](https://github.com/YugaByte/yugabyte-db/blob/master/sample/sportsdb_tables.sql)_ which creates tables and sequences
+* _[sportsdb_inserts.sql](https://github.com/YugaByte/yugabyte-db/blob/master/sample/sportsdb_inserts.sql)_ which loads the sample data into the sportsdb database
+* _[sportsdb_constraints.sql](https://github.com/YugaByte/yugabyte-db/blob/master/sample/sportsdb_constraints.sql)_ which creates unique constraints
+* _[sportsdb_fks.sql](https://github.com/YugaByte/yugabyte-db/blob/master/sample/sportsdb_fks.sql)_ which creates foreign key constraints
 * _[sportsdb_indexes.sql]_(https://github.com/YugaByte/yugabyte-db/blob/master/sample/sportsdb_indexes.sql) which creates indexes
 
 We’ve purposely broken up what would otherwise be a very large script. By breaking it up into building blocks, it’ll be easier to see what YugaByteDB is doing and spot any problems (if you encounter them) a lot easier.
