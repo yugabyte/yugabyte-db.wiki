@@ -30,7 +30,7 @@ You can download the SportsDB database that is compatible with YugaByte DB from 
 * _[sportsdb_inserts.sql](https://github.com/YugaByte/yugabyte-db/blob/master/sample/sportsdb_inserts.sql)_ which loads the sample data into the sportsdb database
 * _[sportsdb_constraints.sql](https://github.com/YugaByte/yugabyte-db/blob/master/sample/sportsdb_constraints.sql)_ which creates unique constraints
 * _[sportsdb_fks.sql](https://github.com/YugaByte/yugabyte-db/blob/master/sample/sportsdb_fks.sql)_ which creates foreign key constraints
-* _[sportsdb_indexes.sql]_(https://github.com/YugaByte/yugabyte-db/blob/master/sample/sportsdb_indexes.sql) which creates indexes
+* _[sportsdb_indexes.sql](https://github.com/YugaByte/yugabyte-db/blob/master/sample/sportsdb_indexes.sql)_ which creates indexes
 
 We’ve purposely broken up what would otherwise be a very large script. By breaking it up into building blocks, it’ll be easier to see what YugaByteDB is doing and spot any problems (if you encounter them) a lot easier.
 <h3>Create the SportsDB Database</h3>
