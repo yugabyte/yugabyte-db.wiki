@@ -4,6 +4,8 @@ To start, make sure you have all the necessary [prerequisites](https://github.co
 
 Let's begin!
 
+## SELECT
+
 **SELECT data from one column**
 
 ```
@@ -55,6 +57,8 @@ Query
 
 _Results_
 
+## ORDER BY
+
 **SELECT with an ascending ORDER BY**
 
 ```
@@ -79,6 +83,8 @@ Query
 
 _Results_
 
+## SELECT DISTINCT
+
 **SELECT with DISTINCT on one column**
 
 ```
@@ -102,6 +108,8 @@ Query
 ```
 
 _Results_
+
+## WHERE
 
 **WHERE clause with an equal = operator**
 
