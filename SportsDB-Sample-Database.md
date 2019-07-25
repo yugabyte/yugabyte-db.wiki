@@ -1,6 +1,6 @@
 <a href="http://www.sportsdb.org/sd">SportsDB</a> is a sample dataset compiled from multiple sources, encompassing a variety of sports including football, baseball, ice hockey and more. It also cross-references many different types of content media. It is capable of supporting queries for the most intense of sports data applications, yet is simple enough for use by those with minimal database experience. The database itself is comprised of over 100 tables and just as many sequences, unique constraints, foreign keys and indexes. The dataset also includes almost 80k rows of data. It has been ported to MySQL, SQL Server and PostgreSQL. You can check out a detailed ER diagram <a href="http://www.sportsdb.org/modules/sd/assets/downloads/sportsdb-27.jpg">here.</a>
 
-<img class="size-full wp-image-1161 aligncenter" src="https://blog.yugabyte.com/wp-content/uploads/2019/07/sportsdb-distrbutedsql-postgresql-01.png" alt="" width="452" height="739" />
+-><img class="size-full wp-image-1161 aligncenter" src="https://blog.yugabyte.com/wp-content/uploads/2019/07/sportsdb-distrbutedsql-postgresql-01.png" alt="" width="452" height="739" /><-
 
 In this post we are going to walk you through how to download and install the PostgreSQL compatible version of SportsDB onto the YugaByte DB distributed SQL database with a replication factor of 3.
 
