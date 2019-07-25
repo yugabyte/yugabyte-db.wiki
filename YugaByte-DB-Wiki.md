@@ -12,8 +12,8 @@ A catalog of sample databases that are PostgreSQL & YugaByte DB compatible.
 ## YSQL Tutorials
 Learn basic and advanced YugaByte DB SQL development using PostgreSQL commands, features and exercises.
 
-* Prerequisites
-* Fundamentals
+* [Prerequisites](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Prerequisites)
+* [Fundamentals](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Fundamentals)
 * JOINs
 * Table Management
 * Constraints
