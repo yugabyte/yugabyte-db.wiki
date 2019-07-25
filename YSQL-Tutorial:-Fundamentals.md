@@ -1,6 +1,6 @@
 In this tutorial, you’ll learn how to use YugaByte DB’s PostgreSQL-compatible YSQL interface to query data from a table using the SELECT and FROM clauses.
 
-To start, make sure you have all the necessary [prerequisites](https://github.com/YugaByte/yugabyte-db/wiki/Prerequisites) and have logged into the YSQL shell.
+To start, make sure you have all the necessary [prerequisites](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Prerequisites) and have logged into the YSQL shell.
 
 Let's begin!
 
