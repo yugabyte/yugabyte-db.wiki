@@ -8,7 +8,7 @@ Let's begin!
 
 **SELECT data from one column**
 
-In this exercise we will select all the data in the _company/_names_ column from the _customers_ table.
+In this exercise we will select all the data in the _company\_names_ column from the _customers_ table.
 
 ```
 select company_name from customers;
