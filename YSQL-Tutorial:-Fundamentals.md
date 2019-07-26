@@ -17,7 +17,7 @@ _The query should return 91 rows._
 
 **SELECT data from multiple columns**
 
-In this exercise we will select the data in three columns from the _employees_ table.
+In this exercise we will select all the data in three columns from the _employees_ table.
 
 ```
 select employee_id,first_name,last_name,birth_date from employees;
