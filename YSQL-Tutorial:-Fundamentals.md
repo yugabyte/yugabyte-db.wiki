@@ -8,12 +8,16 @@ Let's begin!
 
 **SELECT data from one column**
 
+In this exercise we will select the data in the _company_names_ column from the _customers_ table.
+
 ```
 select company_name from customers;
 ```
 _The query should return 91 rows._
 
 **SELECT data from multiple columns**
+
+In this exercise we will select the data in three columns from the _employees_ table.
 
 ```
 select employee_id,first_name,last_name,birth_date from employees;
@@ -22,6 +26,8 @@ _The query should return 9 rows._
 
 **SELECT data from all the columns and rows in a table**
 
+In this exercise we will select all the data, from all columns in the _order_details_ table.
+
 ```
 select * from order_details;
 ```
@@ -29,12 +35,16 @@ _The query should return 2155 rows._
 
 **SELECT with an expression**
 
+In this exercise we will combine the first and last name columns to give us full names, along with their titles from the _employees_ table.
+
 ```
 select first_name || '' || last_name as full_name,title from employees;
 ```
 _The query should return 9 rows._
 
 **SELECT with an expression, but without a FROM clause**
+
+In this exercise we will use an expression, but omit specifying a table because it doesn't require one.
 
 ```
 SELECT 5 * 3 AS result;
