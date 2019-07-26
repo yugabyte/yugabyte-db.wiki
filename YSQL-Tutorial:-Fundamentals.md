@@ -35,7 +35,7 @@ _The query should return 2155 rows._
 
 **SELECT with an expression**
 
-In this exercise we will combine the first and last name columns to give us full names, along with their titles from the _employees_ table.
+In this exercise we will combine the _first\_name_ and _last\_name columns_ to give us full names, along with their titles from the _employees_ table.
 
 ```
 select first_name || '' || last_name as full_name,title from employees;
