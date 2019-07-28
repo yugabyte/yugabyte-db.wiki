@@ -54,18 +54,18 @@ _The query should return 1 row with a result of 15._
 **SELECT with a column alias**
 
 ```
-Query
+SELECT contact_title AS title FROM customers;
 ```
 
-_Results_
+_The query should return 91 rows._
 
 **SELECT with a table alias**
 
 ```
-Query
+SELECT product_id, discount FROM order\_details AS details;
 ```
 
-_Results_
+_The query should return 2155 rows._
 
 ## ORDER BY
 
