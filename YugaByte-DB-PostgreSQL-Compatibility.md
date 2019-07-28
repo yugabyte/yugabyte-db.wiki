@@ -3,12 +3,12 @@ The table documents the compatibility of YugaByte DB against a comprehensive lis
 |  **Functional Category** | **Feature** | **YugaByte 1.3** | **Notes** |
 | :---: | :--- | :---: | :---: |
 |  [Fundamentals](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Fundamentals)| SELECT data from one column | :heavy_check_mark: |  |
-|   | SELECT data from multiple columns | Supported  | |
-|   | SELECT data from all columns | Supported |  |
-|   | SELECT with an expression | Supported |  |
-|   | SELECT with an expression, but without a FROM clause | Supported |  |
-|  |  SELECT with a column alias | Supported | |  
-|| SELECT with a table alias  | Supported | |  
+|   | SELECT data from multiple columns | :heavy_check_mark:  | |
+|   | SELECT data from all columns | :heavy_check_mark: |  |
+|   | SELECT with an expression | :heavy_check_mark: |  |
+|   | SELECT with an expression, but without a FROM clause | :heavy_check_mark: |  |
+|  |  SELECT with a column alias | :heavy_check_mark: | |  
+|| SELECT with a table alias  | :heavy_check_mark: | |  
 ||  SELECT with an ascending ORDER BY |  | |  
 || SELECT with an descending ORDER BY  |  | |  
 ||  SELECT with a ascending and descending ORDER BYs |  | | 
