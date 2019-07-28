@@ -2,8 +2,8 @@ The table documents the compatibility of YugaByte DB against a comprehensive lis
 
 |  **Functional Category** | **Feature** | **YugaByte 1.3** | **Queries** | **Notes** |
 | :---: | :---: | :---: | :---: | :---: |
-|  Fundamentals | SELECT data from one column | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Fundamentals) |  |
-|   | SELECT data from multiple columns | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Fundamentals) |  |
+|  [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Fundamentals)| SELECT data from one column | Supported | |  |
+|   | SELECT data from multiple columns | Supported  |
 |   | SELECT data from all columns | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Fundamentals) |  |
 |   | SELECT with an expression | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Fundamentals) |  |
 |   | SELECT with an expression, but without a FROM clause | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Fundamentals) |  |
