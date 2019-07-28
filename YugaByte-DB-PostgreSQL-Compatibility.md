@@ -2,7 +2,7 @@ The table documents the compatibility of YugaByte DB against a comprehensive lis
 
 |  **Functional Category** | **Feature** | **YugaByte 1.3** | **Notes** |
 | :---: | :--- | :---: | :---: |
-|  [Fundamentals](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Fundamentals)| SELECT data from one column | :white_check_mark: |  |
+|  [Fundamentals](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Fundamentals)| SELECT data from one column | :heavy_check_mark: |  |
 |   | SELECT data from multiple columns | Supported  | |
 |   | SELECT data from all columns | Supported |  |
 |   | SELECT with an expression | Supported |  |
