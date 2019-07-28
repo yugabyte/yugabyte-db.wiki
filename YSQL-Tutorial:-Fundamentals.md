@@ -53,6 +53,8 @@ _The query should return 1 row with a result of 15._
 
 **SELECT with a column alias**
 
+In this exercise we will use the alias _title_ for the _contact_title_ column and output all the rows.
+
 ```
 SELECT contact_title AS title FROM customers;
 ```
@@ -60,6 +62,8 @@ SELECT contact_title AS title FROM customers;
 _The query should return 91 rows._
 
 **SELECT with a table alias**
+
+In this exercise we will use the alias _details_ for the _order\_details_ table and output all the rows.
 
 ```
 SELECT product_id, discount FROM order\_details AS details;
