@@ -63,7 +63,7 @@ _The query should return 91 rows._
 
 **SELECT with a table alias**
 
-In this exercise we will use the alias _details_ for the _order\_details_ table and output all the rows.
+In this exercise we will use the alias _details_ for the _order_\__details_ table and output all the rows.
 
 ```
 SELECT product_id, discount FROM order\_details AS details;
