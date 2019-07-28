@@ -1,16 +1,16 @@
 The table documents the compatibility of YugaByte DB against a comprehensive list of PostgreSQL commands and syntax.
 
-|  **Functional Category** | **Feature** | **YugaByte 1.3** | **Queries** | **Notes** |
-| :---: | :---: | :---: | :---: | :---: |
-|  [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Fundamentals)| SELECT data from one column | Supported | |  |
-|   | SELECT data from multiple columns | Supported  |
-|   | SELECT data from all columns | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Fundamentals) |  |
-|   | SELECT with an expression | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Fundamentals) |  |
-|   | SELECT with an expression, but without a FROM clause | Supported | [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Fundamentals) |  |
-|  |  SELECT with a column alias |  | |  |  |
-|| SELECT with a table alias  |  | |  |  |
-||  SELECT with an ascending ORDER BY |  | |  |  |
-|| SELECT with an descending ORDER BY  |  | |  |  |
+|  **Functional Category** | **Feature** | **YugaByte 1.3** | **Notes** |
+| :---: | :---: | :---: | :---: |
+|  [Fundamentals Tutorial](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Fundamentals)| SELECT data from one column | Supported |  |
+|   | SELECT data from multiple columns | Supported  | |
+|   | SELECT data from all columns | Supported |  |
+|   | SELECT with an expression | Supported |  |
+|   | SELECT with an expression, but without a FROM clause | Supported |  |
+|  |  SELECT with a column alias |  | |  
+|| SELECT with a table alias  |  | |  
+||  SELECT with an ascending ORDER BY |  | |  
+|| SELECT with an descending ORDER BY  |  | |  
 ||  SELECT with a ascending and descending ORDER BYs |  | |  |  |
 ||  SELECT with DISTINCT on one column |  | |  |  |
 ||  SELECT with DISTINCT including multiple columns |  | |  |  |
