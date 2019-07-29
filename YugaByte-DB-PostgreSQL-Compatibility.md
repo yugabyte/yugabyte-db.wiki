@@ -1,4 +1,4 @@
-The table documents the compatibility of YugaByte DB against a comprehensive list of PostgreSQL commands and syntax.
+This table documents the compatibility of YugaByte DB against a comprehensive list of PostgreSQL commands and syntax. In the first column you can find a links with the queries you'll need to test the compatibility yourself.
 
 |  **Functional Category** | **Feature** | **YugaByte 1.3** | **Notes** |
 | :---: | :--- | :---: | :---: |
