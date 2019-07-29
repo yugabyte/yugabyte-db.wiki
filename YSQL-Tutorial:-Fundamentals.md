@@ -75,6 +75,8 @@ _The query should return 2155 rows._
 
 **SELECT with an ascending ORDER BY**
 
+In this exercise we sort _employees_ by _first\_name_ in ascending order.
+
 ```
 SELECT first_name,
        last_name,
@@ -89,6 +91,8 @@ _The query should return 9 rows._
 
 **SELECT with an descending ORDER BY**
 
+In this exercise we sort _employees_ by _first\_name_ in descending order.
+
 ```
 SELECT first_name,
        last_name,
@@ -102,6 +106,8 @@ ORDER BY first_name DESC;
 _The query should return 9 rows._
 
 **SELECT with a ascending and descending ORDER BYs**
+
+In this exercise we sort _employees_ by _first\_name_ in ascending order and then by last name in descending order.
 
 ```
 SELECT first_name,
@@ -227,6 +233,8 @@ _Results_
 
 **SELECT with FETCH and ORDER BY clauses**
 
+In this exercise 
+
 ```
 Query
 ```
@@ -234,6 +242,8 @@ Query
 _Results_
 
 **SELECT with FETCH, OFFSET and ORDER BY clauses**
+
+In this exercise 
 
 ```
 Query
