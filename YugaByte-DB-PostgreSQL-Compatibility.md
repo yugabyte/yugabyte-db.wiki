@@ -12,9 +12,9 @@ This table documents the compatibility of YugaByte DB against a comprehensive li
 ||  SELECT with an ascending ORDER BY | :heavy_check_mark: | |  
 || SELECT with an descending ORDER BY  | :heavy_check_mark: | |  
 ||  SELECT with a ascending and descending ORDER BYs | :heavy_check_mark: | | 
-||  SELECT with DISTINCT on one column |  | | 
-||  SELECT with DISTINCT including multiple columns |  | | 
-|| SELECT with DISTINCT ON expression  |  | |  
+||  SELECT with DISTINCT on one column | :heavy_check_mark:  | | 
+||  SELECT with DISTINCT including multiple columns | :heavy_check_mark: | | 
+|| SELECT with DISTINCT ON expression  | :heavy_check_mark: | |  
 ||  WHERE clause with an equal = operator |  | | 
 ||  WHERE clause with an AND operator |  | | 
 || WHERE clause with an OR operator  |  | | 
