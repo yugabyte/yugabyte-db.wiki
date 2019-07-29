@@ -9,9 +9,9 @@ The table documents the compatibility of YugaByte DB against a comprehensive lis
 |   | SELECT with an expression, but without a FROM clause | :heavy_check_mark: |  |
 |  |  SELECT with a column alias | :heavy_check_mark: | |  
 || SELECT with a table alias  | :heavy_check_mark: | |  
-||  SELECT with an ascending ORDER BY |  | |  
-|| SELECT with an descending ORDER BY  |  | |  
-||  SELECT with a ascending and descending ORDER BYs |  | | 
+||  SELECT with an ascending ORDER BY | :heavy_check_mark: | |  
+|| SELECT with an descending ORDER BY  | :heavy_check_mark: | |  
+||  SELECT with a ascending and descending ORDER BYs | :heavy_check_mark: | | 
 ||  SELECT with DISTINCT on one column |  | | 
 ||  SELECT with DISTINCT including multiple columns |  | | 
 || SELECT with DISTINCT ON expression  |  | |  
