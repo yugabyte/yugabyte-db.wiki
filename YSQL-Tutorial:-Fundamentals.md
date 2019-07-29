@@ -76,26 +76,42 @@ _The query should return 2155 rows._
 **SELECT with an ascending ORDER BY**
 
 ```
-Query
+SELECT first_name,
+       last_name,
+       title,
+       address,
+       city
+FROM employees
+ORDER BY first_name ASC;
 ```
 
-_Results_
+_The query should return 9 rows._
 
 **SELECT with an descending ORDER BY**
 
 ```
-Query
+SELECT first_name,
+       last_name,
+       title,
+       address,
+       city
+FROM employees
+ORDER BY first_name DESC;
 ```
 
-_Results_
+_The query should return 9 rows._
 
 **SELECT with a ascending and descending ORDER BYs**
 
 ```
-Query
+SELECT first_name,
+       last_name
+FROM employees
+ORDER BY first_name ASC,
+         last_name DESC;
 ```
 
-_Results_
+_The query should return 9 rows_
 
 ## SELECT DISTINCT
 
