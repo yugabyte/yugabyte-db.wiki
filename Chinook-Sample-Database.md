@@ -25,13 +25,14 @@ You can download the Chinook database that is compatible with YugaByte DB from o
 
 We’ve purposely broken up what would otherwise be a very large script. By breaking it up into building blocks, it’ll be easier to see what YugaByteDB is doing and spot any problems (if you encounter them) a lot easier.
 <h3>Create the Chinook Database</h3>
+
 ```
 CREATE DATABASE chinook;
 ```
 
 Let’s confirm we have the exercises database by listing out the databases on our cluster.
 ```
-postgres=# \l/
+postgres=# \l
 ```
 Switch to the chinook database.
 ```
