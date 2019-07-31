@@ -67,6 +67,20 @@ chinook=# \i /Users/yugabyte/chinook_songs.sql
 Do a simple SELECT to pull data from the “Track” table to verify we now have some data to play with.
 ```
 chinook=# SELECT "Name", "Composer" FROM "Track" LIMIT 10;
-``
+
+              Name               |                          Composer                          
+---------------------------------+------------------------------------------------------------
+ Boa Noite                       | 
+ The Memory Remains              | Hetfield, Ulrich
+ Plush                           | R. DeLeo/Weiland
+ The Trooper                     | Steve Harris
+ Surprise! You're Dead!          | Faith No More
+ School                          | Kurt Cobain
+ Sometimes I Feel Like Screaming | Ian Gillan, Roger Glover, Jon Lord, Steve Morse, Ian Paice
+ Sad But True                    | Apocalyptica
+ Tailgunner                      | 
+ Tempus Fugit                    | Miles Davis
+(10 rows)
+```
 ## Explore the Chinook Sample DB
 That’s it! You are ready to start exploring the Chinook sample database.
