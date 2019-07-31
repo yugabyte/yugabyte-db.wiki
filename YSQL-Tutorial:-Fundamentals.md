@@ -259,26 +259,40 @@ _This query should return 8 rows._
 **SELECT with a LIMIT clause**
 
 ```
-Query
+SELECT product_id,
+       product_name,
+       unit_price
+FROM products
+LIMIT 12;
 ```
 
-_Results_
+_This query should return 12 rows._
 
 **SELECT with LIMIT and OFFSET clauses**
 
 ```
-Query
+SELECT product_id,
+       product_name,
+       unit_price
+FROM products
+LIMIT 12
+OFFSET 4;
 ```
 
-_Results_
+_This query should return 12 rows._
 
 **SELECT with LIMIT and ORDER BY clauses**
 
 ```
-Query
+SELECT product_id,
+       product_name,
+       unit_price
+FROM products
+ORDER BY product_id DESC
+LIMIT 12;
 ```
 
-_Results_
+_This query should return 12 rows._
 
 ## FETCH
 
