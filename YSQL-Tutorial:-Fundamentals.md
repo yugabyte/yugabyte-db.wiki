@@ -165,6 +165,8 @@ _The query should return 9 rows_
 
 **WHERE clause with an equal = operator**
 
+In this exercise we'll query the _orders_ table and return just the rows that equal the _employee\_id_ of 8.
+
 ```
 SELECT order_id,
        customer_id,
@@ -177,6 +179,8 @@ WHERE employee_id=8;
 _This query should return 104 rows._
 
 **WHERE clause with an AND operator**
+
+In this exercise we'll query the _orders_ table and return just the rows that have an _employee\_id_ of 8 and a _customer\_id_ equal to "FOLKO".
 
 ```
 SELECT order_id,
@@ -192,6 +196,8 @@ _This query should return 6 rows._
 
 **WHERE clause with an OR operator**
 
+In this exercise we'll query the _orders_ table and return just the rows that have an _employee\_id_ of 2 or 1.
+
 ```
 SELECT order_id,
        customer_id,
@@ -206,6 +212,8 @@ _This query should return 219 rows._
 
 **WHERE clause with an IN operator**
 
+In this exercise we'll query the _order\_ details_ table and return just the rows with an _order\_id_ of 10360 or 10368.
+
 ```
 SELECT *
 FROM order_details
@@ -216,6 +224,8 @@ WHERE order_id IN (10360,
 _This query should return 9 rows._
 
 **WHERE clause with a LIKE operator**
+
+In this exercise we'll query the _customers_ table and return just the rows that have a _company_name_ that starts with the letter "F".
 
 ```
 SELECT customer_id,
@@ -230,6 +240,8 @@ _This query should return 8 rows._
 
 **WHERE clause with a BETWEEN operator**
 
+In this exercise we'll query the _orders_ table and return just the rows that have an _order\_id_ between 10,985 and 11,000.
+
 ```
 SELECT order_id,
        customer_id,
@@ -243,6 +255,8 @@ WHERE order_id BETWEEN 10985 AND 11000;
 _This query should return 16 rows._
 
 **WHERE clause with a not equal <> operator**
+
+In this exercise we'll query the _employees_ table and return just the rows where the _employee\_id_ is not eqal to "1".
 
 ```
 SELECT first_name,
@@ -260,6 +274,8 @@ _This query should return 8 rows._
 
 **SELECT with a LIMIT clause**
 
+In this exercise we'll query the _products_ table and return just the first 12 rows.
+
 ```
 SELECT product_id,
        product_name,
@@ -271,6 +287,8 @@ LIMIT 12;
 _This query should return 12 rows._
 
 **SELECT with LIMIT and OFFSET clauses**
+
+In this exercise we'll query the _products_ table and skip the first 4 rows before selecting the next 12.
 
 ```
 SELECT product_id,
@@ -284,6 +302,8 @@ OFFSET 4;
 _This query should return 12 rows._
 
 **SELECT with LIMIT and ORDER BY clauses**
+
+In this exercise we'll query the _products_ table, order the results in a descending order by _product\_id_ and limit the rows returned to 12.
 
 ```
 SELECT product_id,
