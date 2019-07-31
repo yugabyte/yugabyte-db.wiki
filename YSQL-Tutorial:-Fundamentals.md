@@ -155,7 +155,6 @@ SELECT DISTINCT ON (employee_id)employee_id AS id_number,
 FROM orders
 ORDER BY id_number,
          customer_id;
-
 ```
 
 _The query should return 9 rows_
@@ -165,7 +164,12 @@ _The query should return 9 rows_
 **WHERE clause with an equal = operator**
 
 ```
-Query
+SELECT order_id,
+       customer_id,
+       employee_id,
+       order_date
+FROM orders
+WHERE employee_id=8;
 ```
 
 _Results_
@@ -173,7 +177,13 @@ _Results_
 **WHERE clause with an AND operator**
 
 ```
-Query
+SELECT order_id,
+       customer_id,
+       employee_id,
+       order_date
+FROM orders
+WHERE employee_id=8
+  AND customer_id= 'FOLKO';
 ```
 
 _Results_
@@ -181,7 +191,13 @@ _Results_
 **WHERE clause with an OR operator**
 
 ```
-Query
+SELECT order_id,
+       customer_id,
+       employee_id,
+       order_date
+FROM orders
+WHERE employee_id=2
+  OR employee_id=1;
 ```
 
 _Results_
@@ -189,7 +205,10 @@ _Results_
 **WHERE clause with an IN operator**
 
 ```
-Query
+SELECT *
+FROM order_details
+WHERE order_id IN (10360,
+                   10368);
 ```
 
 _Results_
@@ -197,7 +216,12 @@ _Results_
 **WHERE clause with a LIKE operator**
 
 ```
-Query
+SELECT customer_id,
+       company_name,
+       contact_name,
+       city
+FROM customers
+WHERE company_name LIKE 'F%';
 ```
 
 _Results_
@@ -205,7 +229,13 @@ _Results_
 **WHERE clause with a BETWEEN operator**
 
 ```
-Query
+SELECT order_id,
+       customer_id,
+       employee_id,
+       order_date,
+       ship_postal_code
+FROM orders
+WHERE order_id BETWEEN 10985 AND 11000;
 ```
 
 _Results_
@@ -213,7 +243,13 @@ _Results_
 **WHERE clause with a not equal <> operator**
 
 ```
-Query
+SELECT first_name,
+       last_name,
+       title,
+       address,
+       employee_id
+FROM employees
+WHERE employee_id <> 1;
 ```
 
 _Results_
