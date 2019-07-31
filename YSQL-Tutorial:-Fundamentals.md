@@ -172,7 +172,7 @@ FROM orders
 WHERE employee_id=8;
 ```
 
-_Results_
+_This query should return 104 rows._
 
 **WHERE clause with an AND operator**
 
@@ -186,7 +186,7 @@ WHERE employee_id=8
   AND customer_id= 'FOLKO';
 ```
 
-_Results_
+_This query should return 6 rows._
 
 **WHERE clause with an OR operator**
 
@@ -200,7 +200,7 @@ WHERE employee_id=2
   OR employee_id=1;
 ```
 
-_Results_
+_This query should return 219 rows._
 
 **WHERE clause with an IN operator**
 
@@ -211,7 +211,7 @@ WHERE order_id IN (10360,
                    10368);
 ```
 
-_Results_
+_This query should return 9 rows._
 
 **WHERE clause with a LIKE operator**
 
@@ -224,7 +224,7 @@ FROM customers
 WHERE company_name LIKE 'F%';
 ```
 
-_Results_
+_This query should return 8 rows._
 
 **WHERE clause with a BETWEEN operator**
 
@@ -238,7 +238,7 @@ FROM orders
 WHERE order_id BETWEEN 10985 AND 11000;
 ```
 
-_Results_
+_This query should return 16 rows._
 
 **WHERE clause with a not equal <> operator**
 
@@ -252,7 +252,7 @@ FROM employees
 WHERE employee_id <> 1;
 ```
 
-_Results_
+_This query should return 8 rows._
 
 ## LIMIT
 
