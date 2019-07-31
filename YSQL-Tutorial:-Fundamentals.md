@@ -2,6 +2,8 @@ In this tutorial you’ll learn how to use YugaByte DB’s PostgreSQL-compatible
 
 To start, make sure you have all the necessary [prerequisites](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Prerequisites) and have logged into the YSQL shell.
 
+_**Note:** These instructions last tested with YugaByte DB 1.3_
+
 Let's begin!
 
 ## SELECT
@@ -411,6 +413,3 @@ Query
 ```
 
 _Results_
-
-
-_**Note:** These instructions last tested with YugaByte DB 1.3_
