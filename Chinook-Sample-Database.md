@@ -37,11 +37,12 @@ postgres=# \l
 Switch to the chinook database.
 ```
 postgres=# \c chinook
-```
+
 You are now connected to database "chinook" as user "postgres".
 chinook=#
+```
 
-Build the Chinook Tables and Objects
+### Build the Chinook Tables and Objects
 ```
 chinook=# \i /Users/yugabyte/chinook_ddl.sql
 ```
