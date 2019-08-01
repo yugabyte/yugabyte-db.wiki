@@ -320,7 +320,7 @@ _This query should return 12 rows._
 
 **SELECT with FETCH and ORDER BY clauses**
 
-In this exercise we'll query the customers table and order the results by _company\_name_ in ascending order, while limiting the rows returned to 7.
+In this exercise we'll query the _customers_ table and order the results by _company\_name_ in ascending order, while limiting the rows returned to 7.
 
 ```
 SELECT customer_id,
@@ -335,7 +335,7 @@ _This query should return 7 rows._
 
 **SELECT with FETCH, OFFSET and ORDER BY clauses**
 
-In this exercise we'll query the customers table and order the results by _company\_name_ in ascending order, while limiting the rows returned to the 7 that come after the first 2.
+In this exercise we'll query the _customers_ table and order the results by _company\_name_ in ascending order, while limiting the rows returned to the 7 that come after the first 2.
 
 ```
 SELECT customer_id,
@@ -353,19 +353,27 @@ _This query should return 7 rows._
 
 **SELECT with an IN clauses**
 
+In this exercise we will query the _shippers_ table and return only the rows that have a _shipper\_id_ of 1, 2, 3 or 4.
+
 ```
-Query
+SELECT *
+FROM shippers
+WHERE shipper_id IN (1,2,3,4);
 ```
 
-_Results_
+_This query should return 4 rows_
 
 **SELECT with a NOT IN clause**
 
+In this exercise we will query the _shippers_ table and return all the rows, except those that have a _shipper\_id_ of 3 or 4.
+
 ```
-Query
+SELECT *
+FROM shippers
+WHERE shipper_id NOT IN (3,4);
 ```
 
-_Results_
+_This query should return 4 rows_
 
 **SELECT with an IN clause in a subquery using CAST**
 
