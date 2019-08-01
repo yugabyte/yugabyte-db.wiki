@@ -320,7 +320,7 @@ _This query should return 12 rows._
 
 **SELECT with FETCH and ORDER BY clauses**
 
-In this exercise we'll query the customers table and order the results by _company\_name in ascending order, while limiting the rows returned to 7.
+In this exercise we'll query the customers table and order the results by _company\_name_ in ascending order, while limiting the rows returned to 7.
 
 ```
 SELECT customer_id,
@@ -335,7 +335,7 @@ _This query should return 7 rows._
 
 **SELECT with FETCH, OFFSET and ORDER BY clauses**
 
-In this exercise we'll query the customers table and order the results by _company\_name in ascending order, while limiting the rows returned to the 7 that come after the first 2.
+In this exercise we'll query the customers table and order the results by _company\_name_ in ascending order, while limiting the rows returned to the 7 that come after the first 2.
 
 ```
 SELECT customer_id,
