@@ -1,6 +1,6 @@
 In this tutorial you’ll learn how to use YugaByte DB’s PostgreSQL-compatible YSQL interface to query data from the Northwind sample database using SELECT, FROM, ORDER BY, LIMIT and other basic clauses and operators. For detailed information concerning specific clauses or operators, please refer to the official [PostgreSQL documentation](https://www.postgresql.org/docs/).
 
-To start, make sure you have all the necessary [prerequisites](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Prerequisites) and have logged into the YSQL shell.
+To start, make sure you have all the necessary [prerequisites](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Prerequisites) and have logged into the YSQL shell.fetch
 
 _**Note:** These instructions last tested with YugaByte DB 1.3_
 
@@ -388,52 +388,76 @@ _Results_
 **SELECT with BETWEEN**
 
 ```
-Query
+SELECT product_id,
+       product_name,
+       quantity_per_unit
+FROM products
+WHERE product_id BETWEEN 10 AND 20
 ```
 
-_Results_
+_This query should return 11 rows_
 
 **SELECT with NOT BETWEEN**
 
 ```
-Query
+SELECT product_id,
+       product_name,
+       quantity_per_unit
+FROM products
+WHERE product_id NOT BETWEEN 10 AND 20
 ```
 
-_Results_
+_This query should return 66 rows_
 
 ## LIKE
 
 **SELECT with a LIKE operator**
 
 ```
-Query
+SELECT product_id,
+       product_name,
+       quantity_per_unit
+FROM products
+WHERE product_name LIKE '%C%'
 ```
 
-_Results_
+_This query should return 17 rows_
 
 **SELECT with a LIKE operator using % and \_**
 
 ```
-Query
+SELECT product_id,
+       product_name,
+       quantity_per_unit
+FROM products
+WHERE product_name LIKE '_e%'
 ```
 
-_Results_
+_This query should return 5 rows_
 
 **SELECT with a NOT LIKE operator**
 
 ```
-Query
+SELECT product_id,
+       product_name,
+       quantity_per_unit
+FROM products
+WHERE product_name NOT LIKE 'C%'
 ```
 
-_Results_
+_This query should return 68 rows_
 
 **SELECT with an ILIKE operator**
 
 ```
-Query
+SELECT product_id,
+       product_name,
+       quantity_per_unit
+FROM products
+WHERE product_name ILIKE '%C%'
 ```
 
-_Results_
+_This query should return 37 rows_
 
 ## IS NULL
 
