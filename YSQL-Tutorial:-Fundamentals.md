@@ -377,6 +377,8 @@ _This query should return 4 rows_
 
 **SELECT with an IN clause in a subquery**
 
+In this exercise we will query the _orders_ table and return all the rows using a subquery to find all the orders who have an _order\_date_ of 1998-05-06.
+
 ```
 SELECT
    customer_id
@@ -386,11 +388,13 @@ WHERE
    CAST (order_date AS DATE) = '1998-05-06';
 ```
 
-_Results_
+_This query should return 4 rows_
 
 ## BETWEEN
 
 **SELECT with BETWEEN**
+
+In this exercise we will query the _products_ table and find all the products who have a _product\_id_ between 10 and 20.
 
 ```
 SELECT product_id,
@@ -403,6 +407,8 @@ WHERE product_id BETWEEN 10 AND 20
 _This query should return 11 rows_
 
 **SELECT with NOT BETWEEN**
+
+In this exercise we will query the _products_ table and find all the products who have a _product\_id_ that is not between 10 and 20.
 
 ```
 SELECT product_id,
@@ -418,6 +424,8 @@ _This query should return 66 rows_
 
 **SELECT with a LIKE operator**
 
+In this exercise we will query the _products_ table and find all the products whose names have the letter C in them.
+
 ```
 SELECT product_id,
        product_name,
@@ -429,6 +437,8 @@ WHERE product_name LIKE '%C%'
 _This query should return 17 rows_
 
 **SELECT with a LIKE operator using % and \_**
+
+In this exercise we will query the _products_ table and find all the products whose names have a single character before the letter E appears in them.
 
 ```
 SELECT product_id,
@@ -442,6 +452,8 @@ _This query should return 5 rows_
 
 **SELECT with a NOT LIKE operator**
 
+In this exercise we will query the _products_ table and find all the products whose names do not start with the letter C.
+
 ```
 SELECT product_id,
        product_name,
@@ -453,6 +465,8 @@ WHERE product_name NOT LIKE 'C%'
 _This query should return 68 rows_
 
 **SELECT with an ILIKE operator**
+
+In this exercise we will query the _products_ table using the ILIKE operator (which acts like the LIKE operator) to find the products that have the letter C in them. In addition, the ILIKE operator matches value case-insensitively.
 
 ```
 SELECT product_id,
@@ -468,16 +482,32 @@ _This query should return 37 rows_
 
 **SELECT with a IS NULL operator**
 
+In this exercise we will query the _customers_ table and find all the customers who do not have a region assigned to them.
+
 ```
-Query
+SELECT contact_name,
+       contact_title,
+       city,
+       country,
+       region
+FROM customers
+WHERE region IS NULL;
 ```
 
-_Results_
+_This query should return 60 rows_
 
 **SELECT with a IS NOT NULL operator**
 
+In this exercise we will query the _customers_ table and find all the customers who do have a region assigned to them.
+
 ```
-Query
+SELECT contact_name,
+       contact_title,
+       city,
+       country,
+       region
+FROM customers
+WHERE region IS NOT NULL;
 ```
 
-_Results_
+_This query should return 31 rows_
