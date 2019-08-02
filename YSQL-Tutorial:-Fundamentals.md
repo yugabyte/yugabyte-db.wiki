@@ -375,10 +375,15 @@ WHERE shipper_id NOT IN (3,4);
 
 _This query should return 4 rows_
 
-**SELECT with an IN clause in a subquery using CAST**
+**SELECT with an IN clause in a subquery**
 
 ```
-Query
+SELECT
+   customer_id
+FROM
+   orders
+WHERE
+   CAST (order_date AS DATE) = '1998-05-06';
 ```
 
 _Results_
