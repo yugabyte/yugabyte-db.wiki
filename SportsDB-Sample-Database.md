@@ -4,7 +4,7 @@
 
 In this post we are going to walk you through how to download and install the PostgreSQL compatible version of SportsDB onto the YugaByte DB distributed SQL database with a replication factor of 3.
 
-<h2 style="text-align: left;">Download and Install YugaByte DB</h2>
+## Download and Install YugaByte DB
 The latest instructions on how to get up and running are on our Quickstart page here:
 
 https://docs.yugabyte.com/latest/quick-start/
@@ -21,8 +21,10 @@ If you see the above error, try:
 $ ./bin/yb-ctl --rf 3 create --tserver_flags "memory_limit_hard_bytes=6442450944”
 ```
 
-<h2 style="text-align: left;">Download and Install the SportsDB Database</h2>
-<h3>Download the SportsDB Scripts</h3>
+## Download and Install the SportsDB Database
+
+### Download the SportsDB Scripts
+
 You can download the SportsDB database that is compatible with YugaByte DB from our GitHub repo. The five files you’ll need are:
 
 
@@ -33,7 +35,8 @@ You can download the SportsDB database that is compatible with YugaByte DB from 
 * _[sportsdb_indexes.sql](https://github.com/YugaByte/yugabyte-db/blob/master/sample/sportsdb_indexes.sql)_ which creates indexes
 
 We’ve purposely broken up what would otherwise be a very large script. By breaking it up into building blocks, it’ll be easier to see what YugaByteDB is doing and spot any problems (if you encounter them) a lot easier.
-<h3>Create the SportsDB Database</h3>
+
+### Create the SportsDB Database
 
 ```
 CREATE DATABASE sportsdb;
@@ -53,7 +56,7 @@ postgres=# \c sportsdb
 You are now connected to database "sportsdb" as user "postgres".
 sportsdb=#
 ```
-<h3>Build the SportsDB Tables and Sequences</h3>
+### Build the SportsDB Tables and Sequences
 
 ```
 sportsdb=# \i /Users/yugabyte/sportsdb_tables.sql
@@ -65,7 +68,7 @@ We can verify that all 203 tables and sequences have been created by executing:
 sportsdb=# \d
 ```
 
-<h3>Load Sample Data into SportsDB</h3>
+### Load Sample Data into SportsDB
 Next, let’s load our database with sample data, ~80k rows.
 
 ```
@@ -78,7 +81,8 @@ Let’s do a simple SELECT to pull data from the <em>basketball_defensive_stats<
 sportsdb=# SELECT * FROM basketball_defensive_stats WHERE steals_total = '5';
 ```
 
-<h3>Create Unique Constraints and Foreign Keys</h3>
+### Create Unique Constraints and Foreign Keys
+
 Next, let’s create our unique constraints and foreign keys by executing:
 
 ```
@@ -90,7 +94,9 @@ and
 ```
 sportsdb=# \i /Users/yugabyte/sportsdb_fks.sql
 ```
-<h3>Create Indexes</h3>
+
+### Create Indexes
+
 Finally, let’s create our indexes by executing:
 
 ```
@@ -98,5 +104,6 @@ sportsdb=# \i /Users/yugabyte/sportsdb_indexes.sql
 ```
 
 <strong>Note:</strong> If you have worked with the SportDB sample database in the past, you know that the index creation section specifies the use of a BTREE index. YugaByte DB makes use of LSM trees, so we’ve modified the script as such. You can read more about LSM vs BTREE in our post, <a href="https://blog.yugabyte.com/a-busy-developers-guide-to-database-storage-engines-the-basics/">“A Busy Developer’s Guide to Database Storage Engines  -  The Basics.”</a> Even if we had not specified LSM, you would have seen an informational message that advised you that YugaByte DB had made the switch behind the scenes.
-<h2 style="text-align: left;">Explore SportsDB</h2>
+
+## Explore SportsDB
 That’s it! You are ready to start exploring SportsDB running on YugaByte DB using your favorite PostgreSQL admin or development tool. You can learn more about the SportsDB project, libraries, samples, web services and more by visiting the project page <a href="http://www.sportsdb.org/sd">here.</a>

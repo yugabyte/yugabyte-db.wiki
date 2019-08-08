@@ -10,13 +10,16 @@ Here’s an ER diagram of the Chinook data model:
 
 ![](https://3lr6t13cowm230cj0q42yphj-wpengine.netdna-ssl.com/wp-content/uploads/2019/07/distributed-sql-scale-out-postgresql-chinook-01.png)
 
-<h2 style="text-align: left;">Download and Install YugaByte DB</h2>
+## Download and Install YugaByte DB
+
 The latest instructions on how to get up and running are on our Quickstart page here:
 
 https://docs.yugabyte.com/latest/quick-start/
 
-<h2 style="text-align: left;">Download and Install the Chinook Database</h2>
-<h3>Download the Chinook Scripts</h3>
+## Download and Install the Chinook Database
+
+### Download the Chinook Scripts
+
 You can download the Chinook database that is compatible with YugaByte DB from our GitHub repo. The three files are:
 
 * [chinook_ddl.sql](https://github.com/YugaByte/yugabyte-db/blob/master/sample/chinook_ddl.sql) which creates tables and constraints
@@ -24,7 +27,8 @@ You can download the Chinook database that is compatible with YugaByte DB from o
 * [chinook_songs.sql](https://github.com/YugaByte/yugabyte-db/blob/master/sample/chinook_songs.sql) which loads individual song information
 
 We’ve purposely broken up what would otherwise be a very large script. By breaking it up into building blocks, it’ll be easier to see what YugaByteDB is doing and spot any problems (if you encounter them) a lot easier.
-<h3>Create the Chinook Database</h3>
+
+### Create the Chinook Database
 
 ```
 CREATE DATABASE chinook;

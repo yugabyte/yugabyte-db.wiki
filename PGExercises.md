@@ -10,7 +10,8 @@ The latest instructions on how to get up and running are on our Quickstart page 
 
 https://docs.yugabyte.com/latest/quick-start/
 
-### ## Download and Install the PGExercises Database
+## Download and Install the PGExercises Database
+
 ### Download the PGExercises Scripts
 You can download the PGExercises database that is compatible with YugaByte DB from our GitHub repo. The two files are:
 
