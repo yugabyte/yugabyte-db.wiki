@@ -13,7 +13,7 @@ Learn basic and advanced YugaByte DB SQL development using PostgreSQL commands, 
 
 * [Prerequisites](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Prerequisites)
 * [Fundamentals](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Fundamentals)
-* [JOINs] (https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-JOINS)
+* [JOINs](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-JOINS)
 * Table Management
 * Constraints
 * Datatypes
