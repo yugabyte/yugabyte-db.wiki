@@ -41,7 +41,7 @@ This table documents the compatibility of YugaByte DB against a comprehensive li
 ||  SELECT with an INNER JOIN |  | | 
 ||  SELECT with a LEFT OUTER JOIN |  | |
 ||  SELECT with a LEFT OUTER JOIN with rows only from left table |  | | 
-||  SELECT with RIGHT OUTER JOIN |  | | 
+||  SELECT with RIGHT OUTER JOIN | :heavy_check_mark: | | 
 ||  SELECT with FULL RIGHT OUTER JOIN |  | | 
 ||  SELECT with FULL OUTER JOIN |  | | 
 ||  SELECT with FULL OUTER JOIN with only unque rows in both tables|  | |
