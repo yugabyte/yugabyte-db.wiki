@@ -22,7 +22,7 @@ INNER JOIN orders ON employees.employee_id = orders.employee_id;
 ```
 _The query should return 9 rows._
 
-**SELECT with an INNER JOIN and ORDER BY*
+**SELECT with an INNER JOIN and ORDER BY**
 
 In this exercise we will query the _employees_ table by using an _INNER JOIN_ with the _orders_ table and order the results by _product\_id_ in a descending order.
 
@@ -36,7 +36,7 @@ ORDER BY products.product_id DESC;
 ```
 _The query should return 156 rows._
 
-**SELECT with an INNER JOIN and WHERE clause*
+**SELECT with an INNER JOIN and WHERE clause**
 
 In this exercise we will query the _products_ table by using an _INNER JOIN_ with the _order\_details_ table where the _product\_id_ equals 2.
 
@@ -50,7 +50,7 @@ WHERE products.product_id = 2;
 ```
 _The query should return 44 rows._
 
-**SELECT with an INNER JOIN and three tables*
+**SELECT with an INNER JOIN and three tables**
 
 In this exercise we will query the _orders_ table by using an _INNER JOIN_ with the _customers_ and _employees_table.
 
