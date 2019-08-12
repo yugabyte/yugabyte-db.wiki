@@ -174,6 +174,7 @@ CROSS JOIN suppliers;
 _The query should return 2,639 rows._
 
 ## NATURAL JOINs
+
 **SELECT with a NATURAL INNER JOIN**
 
 In this exercise we will query the _products_ table using a _NATURAL INNER JOIN_ with the _order\_details_ table.
