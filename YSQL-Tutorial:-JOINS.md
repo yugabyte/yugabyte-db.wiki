@@ -80,8 +80,6 @@ ORDER BY company_name DESC;
 ```
 _The query should return 91 rows._
 
-##
-
 **SELECT with RIGHT OUTER JOIN**
 
 In this exercise we will query _customers_ table using a _FULL OUTER JOIN_ on _orders_.
