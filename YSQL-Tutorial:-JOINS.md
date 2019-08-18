@@ -80,30 +80,7 @@ ORDER BY company_name DESC;
 ```
 _The query should return 91 rows._
 
-**SELECT with a LEFT OUTER JOIN with rows only from the left table**
-
-In this exercise we will query the _customers_ table XXX.
-
-```
-TBD
-```
-_The query should return XX rows._
-
 ##
-
-**SELECT with a RIGHT OUTER JOIN**
-
-In this exercise we will query the _customers_ table using a _RIGHT JOIN_ with the _orders_ table.
-
-```
-SELECT DISTINCT customers.company_name,
-                customers.contact_name,
-                orders.ship_region
-FROM customers
-RIGHT JOIN orders ON customers.region = orders.ship_region
-ORDER BY company_name DESC;
-```
-_The query should return 33 rows._
 
 **SELECT with RIGHT OUTER JOIN**
 
