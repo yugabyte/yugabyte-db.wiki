@@ -105,14 +105,19 @@ ORDER BY company_name DESC;
 ```
 _The query should return 33 rows._
 
-**SELECT with FULL RIGHT OUTER JOIN**
+**SELECT with RIGHT OUTER JOIN**
 
-In this exercise we will query xxx
+In this exercise we will query _customers_ table using a _FULL OUTER JOIN_ on _orders_.
 
 ```
-xxx
+SELECT DISTINCT customers.company_name,
+                customers.contact_name,
+                orders.ship_region
+FROM customers
+RIGHT OUTER JOIN orders ON customers.region = orders.ship_region
+ORDER BY company_name DESC;
 ```
-_The query should return xx rows._
+_The query should return 33 rows._
 
 **SELECT with FULL OUTER JOIN**
 
