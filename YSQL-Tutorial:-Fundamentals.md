@@ -616,4 +616,173 @@ HAVING category_id < 4;
 
 _This query should return 37 rows_
 
+## UNION
 
+**SELECT with a UNION**
+
+In this exercise we will query the _suppliers_ and _customers_ table and combine the result sets while removing duplicates it finds.
+
+```
+SELECT company_name
+FROM suppliers
+UNION
+SELECT company_name
+FROM customers;
+```
+
+_This query should return 120 rows_
+
+**SELECT with a UNION ALL**
+
+In this exercise we will query the _suppliers_ and _customers_ tables and combine the result sets without removing duplicates if they exist.
+
+```
+SELECT company_name
+FROM suppliers
+UNION ALL
+SELECT company_name
+FROM customers;
+```
+
+_This query should return 120 rows_
+
+**SELECT with a UNION and ORDER BY**
+
+In this exercise we will query the _suppliers_ and _customers_ tables, combine the result sets without removing duplicates if they exist and ordering them in descending order.
+
+```
+SELECT company_name
+FROM suppliers
+UNION ALL
+SELECT company_name
+FROM customers
+ORDER BY company_name DESC
+```
+
+_This query should return 120 rows_
+
+## INTERSECT
+
+**SELECT with an INTERSECT**
+
+In this exercise we will query the _orders_ and _country_ tables and return the result sets that are found in both tables.
+
+```
+SELECT ship_country
+FROM orders INTERSECT
+SELECT country
+FROM suppliers;
+```
+
+_This query should return 12 rows_
+
+**SELECT with an INTERSECT AND ORDER BY**
+
+In this exercise we will query the _orders_ and _country_ tables, return the result sets that are found in both tables and oder them by _ship\_country_.
+
+```
+SELECT ship_country
+FROM orders INTERSECT
+SELECT country
+FROM suppliers
+ORDER BY ship_country;
+```
+
+_This query should return 12 rows_
+
+## EXCEPT
+
+**SELECT with an EXCEPT**
+
+In this exercise we will query the _orders_ and _country_ tables and return the distinct rows from the first query that are not in the output of the second.
+
+```
+SELECT ship_country
+FROM orders
+EXCEPT
+SELECT country
+FROM suppliers;
+```
+
+_This query should return 9 rows_
+
+## GROUPING SETS
+
+**SELECT with a GROUP BY and GROUPING SETS**
+
+In this exercise we will query the _suppliers_ table and group the _number\_of\_people_ results into _city_, _country_ and _contact\_title_ sets.
+
+```
+SELECT contact_title,
+       count(contact_title) AS number_of_people,
+       city,
+       country
+FROM suppliers
+GROUP BY GROUPING
+SETS (city,
+      country,
+      contact_title);
+```
+
+_This query should return 60 rows_
+
+## CUBE
+
+**SELECT with a GROUP BY and CUBE**
+
+In this exercise we will query the _products_ table, group the results and then generate multiple grouping sets from the results.
+
+```
+SELECT product_id, supplier_id, product_name, 
+       SUM(units_in_stock)
+FROM products
+GROUP BY product_id, CUBE(supplier_id);
+```
+
+_This query should return 154 rows_
+
+**SELECT with a GROUP BY and a partial CUBE**
+
+In this exercise we will query the _products_ table, group the results and then generate a subset of grouping sets from the results.
+
+```
+SELECT product_id, supplier_id, product_name, 
+       SUM(units_in_stock)
+FROM products
+GROUP BY product_id, CUBE(product_id, supplier_id);
+```
+
+_This query should return 200 rows_
+
+## ROLLUP
+
+**SELECT with a GROUP BY and ROLLUP**
+
+In this exercise we will query the _products_ table, group the results by _product\_id_ and then generate multiple grouping sets from the results using ROLLUP.
+
+```
+SELECT product_id,
+       supplier_id,
+       product_name,
+       SUM(units_in_stock)
+FROM products
+GROUP BY product_id,
+         ROLLUP(supplier_id);
+```
+
+_This query should return 154 rows_
+
+**SELECT with a GROUP BY and PARTIAL ROLLUP**
+
+In this exercise we will query the _products_ table, group the results by _product\_id_ and then generate multiple grouping sets from the results using ROLLUP.
+
+```
+SELECT product_id,
+       supplier_id,
+       product_name,
+       SUM(units_in_stock)
+FROM products
+GROUP BY product_id ROLLUP(supplier_id, product_id);
+```
+
+_This query should return TBD rows_
