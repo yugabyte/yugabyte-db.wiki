@@ -12,3 +12,21 @@ A primitive value ([primitive_value.h](https://github.com/YugaByte/yugabyte-db/b
 A DocKey corresponds to the primary key in a SQL table, including some internal information such as the computed hash value corresponding to the hash-based components of that primary key. Also, if the schema of a certain table has range components, e.g. (h1, h2, r1, r2), then prefixes obtained by trimming the list of range components could logically be considered valid DocKeys as well -- in this example (h1, h2) and (h1, h2, r1).
 
 A SubDocKey consists of a DocKey followed by a sequence of "subkeys". These subkeys represent a path from the "root" of a particular row in a table to the individual piece of data being represented. The first subkey is typically a column id, and it could be followed by e.g. a key in a map (if the column's data type is a map).
+
+## DocKey encoding
+
+A DocKey is encoded slightly differently based on whether it has hash components and whether it is for a YSQL system table or not.
+
+First, for YSQL system tables (which are stored in the master Raft group) the key starts with the following components:
+- kTableId byte (`y`)
+- YSQL system table UUID (16 bytes)
+
+Then, if there are hash components in the primary key:
+- kUInt16Hash byte (`G`)
+- 2 bytes (big-endian) with the 
+- Hash components, encoded as primitive values
+- kGroupEnd (`!`) to indicate the end of hash components. This is not present if there are no hash components.
+
+Then, for range components:
+- Range components encoded as primitive values
+- kGroupEnd (`!`) to indicate the end of range components. This is **present** even if there are no range components.
