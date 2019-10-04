@@ -786,3 +786,22 @@ GROUP BY product_id,
 ```
 
 _This query should return TBD rows_
+
+## SUBQUERY
+
+**SELECT with a GROUP BY and ROLLUP**
+
+In this exercise we will query the _products_ table and specify a subquery in the WHERE clause which the results to those who have a _supplier\__id_ greater than 5.
+
+```
+SELECT product_id,
+       product_name,
+       unit_price
+FROM products
+WHERE unit_price >
+    (SELECT avg(unit_price)
+     FROM products
+     WHERE supplier_id > 5)
+```
+
+_This query should return 25 rows_
