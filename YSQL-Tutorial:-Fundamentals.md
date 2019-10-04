@@ -766,8 +766,7 @@ SELECT product_id,
        product_name,
        SUM(units_in_stock)
 FROM products
-GROUP BY product_id,
-         ROLLUP(supplier_id);
+GROUP BY product_id, rollup(supplier_id, product_id);
 ```
 
 _This query should return 154 rows_
@@ -782,7 +781,8 @@ SELECT product_id,
        product_name,
        SUM(units_in_stock)
 FROM products
-GROUP BY product_id ROLLUP(supplier_id, product_id);
+GROUP BY product_id,
+         rollup(supplier_id);
 ```
 
 _This query should return TBD rows_
