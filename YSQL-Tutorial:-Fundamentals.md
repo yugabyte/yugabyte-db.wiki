@@ -789,9 +789,9 @@ _This query should return TBD rows_
 
 ## SUBQUERY
 
-**SELECT with a GROUP BY and ROLLUP**
+**SELECT with a Subquery and an IN operator**
 
-In this exercise we will query the _products_ table and specify a subquery in the WHERE clause which the results to those who have a _supplier\__id_ greater than 5.
+In this exercise we will query the _products_ table and specify a subquery in the WHERE clause which limits the results to those who have a _supplier\_id_ greater than 5.
 
 ```
 SELECT product_id,
@@ -805,3 +805,40 @@ WHERE unit_price >
 ```
 
 _This query should return 25 rows_
+
+**SELECT with a Subquery and an IN operator**
+
+In this exercise we will query the _products_ table and specify a subquery in the WHERE clause which limits the results to those who have a _quantity_ greater than 100.
+
+```
+SELECT product_id,
+       product_name,
+       quantity_per_unit
+FROM products
+WHERE product_id IN
+    (SELECT product_id
+     FROM order_details
+     WHERE quantity > 100)
+```
+
+_This query should return 12 rows_
+
+**SELECT with a Subquery and an EXISTS operator**
+
+In this exercise we will query the _customers_ table and specify a subquery in the WHERE clause which limits the results to those who EXIST in both the _customers_ and _suppliers_ tables.
+
+```
+SELECT company_name,
+       contact_name,
+       phone,
+       fax
+FROM customers
+WHERE EXISTS
+    (SELECT a.country,
+            b.country
+     FROM customers AS a,
+          suppliers AS b
+     WHERE a.country=b.country)
+```
+
+_This query should return 12 rows_
