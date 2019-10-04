@@ -766,7 +766,7 @@ SELECT product_id,
        product_name,
        SUM(units_in_stock)
 FROM products
-GROUP BY product_id, rollup(supplier_id, product_id);
+GROUP BY product_id, ROLLUP(supplier_id, product_id);
 ```
 
 _This query should return 154 rows_
@@ -782,7 +782,7 @@ SELECT product_id,
        SUM(units_in_stock)
 FROM products
 GROUP BY product_id,
-         rollup(supplier_id);
+         ROLLUP(supplier_id);
 ```
 
 _This query should return TBD rows_
@@ -842,3 +842,141 @@ WHERE EXISTS
 ```
 
 _This query should return 12 rows_
+
+## ANY
+
+**SELECT with a Subquery and an IN operator**
+
+In this exercise we will query the _products_ table and specify a subquery in the WHERE clause which limits the results to _suppliers_ from 'Japan'.
+
+```
+SELECT product_name
+FROM products
+WHERE supplier_id=any
+    (SELECT supplier_id
+     FROM suppliers
+     WHERE country='Japan');
+```
+
+_This query should return 6 rows_
+
+**SELECT with a Subquery and an <> operator**
+
+TBD
+
+```
+TBD
+```
+
+_This query should return TBD rows_
+
+## ALL
+
+**SELECT with an ALL Operator**
+
+In this exercise we will query the _products_ table and specify a subquery in the WHERE clause which limits the results to _suppliers_ with a _supplier\_id_ of 7.
+
+```
+SELECT product_name,
+       product_id,
+       supplier_id
+FROM products
+WHERE supplier_id=all
+    (SELECT supplier_id
+     FROM suppliers
+     WHERE supplier_id=7);
+```
+
+_This query should return 5 rows_
+
+## INSERT
+
+**INSERT one row**
+
+In this exercise we will insert one row into the _shippers_ table.
+
+```
+INSERT INTO shippers
+VALUES (7, 'UPS', '(800) 888-8888');
+```
+
+_This query should insert 1 row_
+
+**INSERT multiple rows**
+
+In this exercise we will insert multiple rows into the _shippers_ table.
+
+```
+INSERT
+	INTO
+	shippers (shipper_id,
+	company_name,
+	phone)
+VALUES (9,'United Postal Service','(800) 888-8889'),
+       (10,'Le Poste','(800) 888-8810'),
+       (11,'Deutsche Post','(800) 888-8811'),
+       (12,'Royal Mail','(800) 888-8812');
+```
+
+_This query should insert 4 rows_
+
+**INSERT with a DEFAULT value**
+
+TBD
+
+```
+TBD
+```
+
+_This query should insert TBD rows_
+
+**INSERT with data from another table**
+
+In this exercise we will insert multiple rows into the _shippers_ table by first selecting data from the _suppliers_ table.
+
+```
+INSERT INTO shippers
+SELECT supplier_id,
+       company_name,
+       phone
+FROM suppliers
+WHERE supplier_id = 24
+```
+
+_This query should insert 1 row_
+
+**INSERT with a RETURNING clause**
+
+In this exercise we will insert a row into the _shippers_ table and return the last _shipper\_id_ .
+
+```
+INSERT INTO shippers (shipper_id, company_name, phone)
+VALUES ('52', 'Flipkart', '+91 8861009134') RETURNING shipper_id;
+```
+
+_This query should insert and return 1 row_
+
+## UPDATE
+
+**UPDATE with a WHERE clause**
+
+In this exercise we will update the _customers_ table with a new _company\_name_ where the _customer\_id_ equals FAMIA.
+
+```
+UPDATE customers
+SET company_name='Family Agriculture'
+WHERE customer_id='FAMIA';
+```
+
+_This query should update 1 row_
+
+**UPDATE all rows in a table**
+
+TBD
+
+```
+TBD
+```
+
+_This query should update TBD row_
+
