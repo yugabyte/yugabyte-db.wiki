@@ -785,7 +785,7 @@ GROUP BY product_id,
          ROLLUP(supplier_id);
 ```
 
-_This query should return TBD rows_
+_This query should return 154 rows_
 
 ## SUBQUERY
 
@@ -860,16 +860,6 @@ WHERE supplier_id=any
 
 _This query should return 6 rows_
 
-**SELECT with a Subquery and an <> operator**
-
-TBD
-
-```
-TBD
-```
-
-_This query should return TBD rows_
-
 ## ALL
 
 **SELECT with an ALL Operator**
@@ -922,13 +912,31 @@ _This query should insert 4 rows_
 
 **INSERT with a DEFAULT value**
 
-TBD
+In this exercise we will first ALTER the _shippers_ table to have defauly values on several columns. Next, we'll INSERT data into the table making use of the default values.
 
 ```
-TBD
+ALTER TABLE shippers
+ALTER phone
+SET DEFAULT '+978 93937650'
+
+ALTER TABLE shippers
+ALTER company_name
+SET DEFAULT 'Adidas Sports'
+
+ALTER TABLE shippers
+ALTER shipper_id
+SET DEFAULT 10
+
+INSERT INTO shippers (shipper_id, company_name, phone)
+VALUES ('15','Nelson Technologies', DEFAULT);
+INSERT INTO shippers (shipper_id, company_name, phone)
+VALUES (DEFAULT, 'Amazon', '+91 968611321');
+INSERT INTO shippers (shipper_id, company_name, phone)
+VALUES ('43', DEFAULT, '+53 456558521');
+
 ```
 
-_This query should insert TBD rows_
+_This query should insert 3 rows_
 
 **INSERT with data from another table**
 
@@ -972,11 +980,12 @@ _This query should update 1 row_
 
 **UPDATE all rows in a table**
 
-TBD
+In this exercise we will update the _shippers_ table and set the phone number for all the companies to '1-999-999-9999'.
 
 ```
-TBD
+UPDATE shippers
+SET phone='1-999-999-9999'
 ```
 
-_This query should update TBD row_
+_This query should update 16 rows_
 
