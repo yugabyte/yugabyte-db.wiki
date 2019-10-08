@@ -989,3 +989,36 @@ SET phone='1-999-999-9999'
 
 _This query should update 16 rows_
 
+## DELETE
+
+**DELETE with a WHERE clause**
+
+In this exercise we will create a simple table, add values and delete a specific row.
+
+```
+CREATE TABLE employeestest (
+    employee_id smallint not NULL,
+    last_name character varying(20) NOT NULL,
+    first_name character varying(10) NOT NULL
+);
+
+INSERT into employeestest
+VALUES
+	(1, 'Smith', 'Bill'),
+	(2, 'McKay', 'Sally');
+
+DELETE FROM employeestest WHERE employee_id = '1';
+```
+
+_This final query should delete 1 row_
+
+**DELETE all rows**
+
+In this exercise we will delete all the rows in the _employeestest_ table.
+
+```
+DELETE FROM employeestest;
+```
+
+_This query should delete all rows_
+
