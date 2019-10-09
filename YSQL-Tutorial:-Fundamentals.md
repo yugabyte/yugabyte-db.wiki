@@ -1022,3 +1022,98 @@ DELETE FROM employeestest;
 
 _This query should delete all rows_
 
+## EXISTS
+
+**SELECT with an EXISTS Operator**
+
+In this exercise we select data from the _customers_ table that meets the conditions of our subquery using the EXISTS operator.
+
+```
+SELECT company_name,
+       contact_name,
+       phone,
+       fax
+FROM customers
+WHERE EXISTS
+    (SELECT a.country,
+            b.country
+     FROM customers AS a,
+          suppliers AS b
+     WHERE a.country=b.country)
+```
+
+_This query should return 91 rows_
+
+**SELECT with a NOT EXISTS Operator**
+
+In this exercise we select data from the _customers_ table that meets the conditions of our subquery using the NOT EXISTS operator. From the result we can see that all countries are represented in the _customers_ and _suppliers_ tables.
+
+```
+SELECT company_name,
+       contact_name,
+       phone,
+       fax
+FROM customers
+WHERE NOT EXISTS
+    (SELECT a.country,
+            b.country
+     FROM customers AS a,
+          suppliers AS b
+     WHERE a.country=b.country);
+```
+
+_This query should return no rows_
+
+**SELECT with EXISTS and NULL Operators**
+
+In this exercise we select data from the _customers_ table that meets the conditions of our subquery using the EXISTS and NULL operators.
+
+```
+SELECT company_name,
+       contact_name,
+       phone,
+       fax
+FROM customers
+WHERE EXISTS
+    (SELECT NULL);
+```
+
+_This query should return 91 rows_
+
+**SELECT with EXISTS and AND Operators**
+
+In this exercise we select data from the _products_ table that meets the conditions of our subquery using the EXISTS and AND operators.
+
+```
+SELECT product_id,
+       product_name,
+       quantity_per_unit,
+       unit_price
+FROM products a
+WHERE EXISTS
+    (SELECT a.supplier_id,
+            b.supplier_id
+     FROM suppliers AS b
+     WHERE a.supplier_id=b.supplier_id
+       AND unit_price > 30)
+```
+
+_This query should return 24 rows_
+
+**UPDATE with an EXISTS Operator**
+
+In this exercise we UPDATE data in the _suppliers_ table that meets the conditions of our subquery using the EXISTS operator.
+
+```
+UPDATE products
+SET product_name=
+  (SELECT suppliers.company_name
+   FROM suppliers
+   WHERE products.product_id = suppliers.supplier_id)
+WHERE EXISTS
+    (SELECT 1
+     FROM suppliers
+     WHERE products.product_id = suppliers.supplier_id);
+```
+
+_This query should update 29 rows_
