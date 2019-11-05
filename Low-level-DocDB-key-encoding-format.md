@@ -5,7 +5,7 @@ The "value type" is an enum that defines the types of individual components of a
 It is defined in [value_type.h](https://github.com/YugaByte/yugabyte-db/blob/master/src/yb/docdb/value_type.h).
 
 ## Primitive values
-A primitive value ([primitive_value.h](https://github.com/YugaByte/yugabyte-db/blob/master/src/yb/docdb/primitive_value.h)) represents a single component of a primary key or a number of other simple data types that could be used during key encoding., which could be e.g. integer, a string, an internal 16-bit hash value, a UUID, etc. An encoded primitive value always starts with a value type byte, followed by a data type specific encoding that is binary-sortable, i.e. its lexicographical comparison order as a byte sequence matches the correct logical comparison order of the data type.
+A primitive value ([primitive_value.h](https://github.com/YugaByte/yugabyte-db/blob/master/src/yb/docdb/primitive_value.h)) represents a single component of a primary key or a number of other simple data types that could be used during key encoding, which could be e.g. integer, a string, an internal 16-bit hash value, a UUID, etc. An encoded primitive value always starts with a value type byte, followed by a data type specific encoding that is binary-sortable, i.e. its lexicographical comparison order as a byte sequence matches the correct logical comparison order of the data type.
 
 ## DocKey vs SubDocKey
 
