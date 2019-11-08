@@ -18,3 +18,15 @@ CREATE INDEX "order_table_index" ON orders USING btree (employee_id);
 
 ```
 
+## DROP INDEX
+
+**DROP an INDEX on a table**
+
+In this exercise we'll drop an index on the _ORDERS_ table.
+
+```
+
+DROP INDEX "order_table_index";
+
+```
+
