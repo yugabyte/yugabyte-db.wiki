@@ -40,8 +40,49 @@ ORDER BY tablename,
 
 **CREATE HASH INDEXES**
 
-In this exercise we will create an _HASH_ index on the _customers_ table using _company_name_.
+In this exercise we will create a _HASH_ index on the _customers_ table using _company\_name_.
 
 ```
 CREATE INDEX "customers_hash_index" ON customers USING HASH (company_name);
+```
+
+**CREATE UNIQUE INDEX on a single column**
+
+In this exercise we will create a unique index on the _products_ table using _product\_id__.
+
+```
+CREATE UNIQUE INDEX "products_unique_index" ON products USING btree(product_id);
+```
+
+**CREATE UNIQUE INDEX on multiple columns**
+
+In this exercise we will create a unique index on the _products_ table using _product\_id__ and _product\_name_.
+
+```
+CREATE UNIQUE INDEX "products_unique_index" ON products USING btree(product_id, product_name);
+```
+
+**CREATE INDEX with expression**
+
+In this exercise we will create an index on the _shippers_ table using _company\_name_ and the _lower_ expression.
+
+```
+CREATE INDEX "shipper_expr_index" ON shippers USING btree (lower(company_name))
+```
+**CREATE a partial INDEX
+
+In this exercise we will create a partial index on the _orders_ table using only employee's whose ID is equal to 4.
+
+```
+CREATE INDEX "order_partial_index" ON orders USING btree (employee_id)
+WHERE employee_id=4;
+```
+
+**CREATE a multicolumn INDEX with a WHERE clause
+
+In this exercise we will create a multicolumn index on the _products_ table where the _category\_id_ is greater than 2.
+
+```
+CREATE INDEX "products_index_multi_expr" ON products USING btree(product_id, product_name)
+WHERE category_id > 2;
 ```
