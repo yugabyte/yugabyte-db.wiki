@@ -20,7 +20,7 @@ Learn basic and advanced YugaByte DB SQL development using PostgreSQL commands, 
 * Schemas
 * Expressions & Operators
 * Stored Procedures
-* Indexes
+* [Indexes](https://github.com/yugabyte/yugabyte-db/wiki/YSQL-Tutorial:-Indexes)
 * Views
 * Triggers
 * Database Management
