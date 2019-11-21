@@ -69,7 +69,7 @@ In this exercise we will create an index on the _shippers_ table using _company\
 ```
 CREATE INDEX "shipper_expr_index" ON shippers USING btree (lower(company_name))
 ```
-**CREATE a partial INDEX
+**CREATE a partial INDEX**
 
 In this exercise we will create a partial index on the _orders_ table using only employee's whose ID is equal to 4.
 
@@ -78,7 +78,7 @@ CREATE INDEX "order_partial_index" ON orders USING btree (employee_id)
 WHERE employee_id=4;
 ```
 
-**CREATE a multicolumn INDEX with a WHERE clause
+**CREATE a multicolumn INDEX with a WHERE clause**
 
 In this exercise we will create a multicolumn index on the _products_ table where the _category\_id_ is greater than 2.
 
