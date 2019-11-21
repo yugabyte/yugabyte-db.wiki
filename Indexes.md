@@ -1,23 +1,25 @@
 In this tutorial you’ll learn how to use YugaByte DB’s PostgreSQL-compatible YSQL interface to create and use Indexes using the Northwind sample database. For detailed information concerning Indexes, please refer to the official [PostgreSQL documentation](https://www.postgresql.org/docs/).
 
-To start, make sure you have all the necessary [prerequisites](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Prerequisites) and have logged into the YSQL shell.fetch
+To start, make sure you have all the necessary [prerequisites](https://github.com/YugaByte/yugabyte-db/wiki/YSQL-Tutorial:-Prerequisites) and have logged into the YSQL shell.
 
-_**Note:** These instructions last tested with YugaByte DB 1.3_
+_**Note:** These instructions last tested with YugaByte DB 2.0.1_
 
 Let's begin!
 
-## INNER JOIN
+## INDEXES
 
-**SELECT with an INNER JOIN**
+**CREATE INDEX*
 
-In this exercise we will query the _employees_ table using an _INNER JOIN_ with the _orders_ table.
+In this exercise we will create an index on the _orders_ table using the _employee\_id_ column.
 
 ```
-SELECT DISTINCT employees.employee_id,
-       employees.last_name,
-       employees.first_name,
-       employees.title
-FROM employees
-INNER JOIN orders ON employees.employee_id = orders.employee_id;
+CREATE INDEX "order_table_index" ON orders USING btree (employee_id);
 ```
-_The query should return 9 rows._
+
+**DROP INDEX*
+
+In this exercise we will drop the index _order\_table\_index_.
+
+```
+DROP INDEX "order_table_index";
+```
