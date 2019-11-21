@@ -1117,3 +1117,19 @@ WHERE EXISTS
 ```
 
 _This query should update 29 rows_
+
+## UPSERT
+
+**INSERT ON CONFLICT**
+
+In this exercise we will insert data into the _customers_ table specifying that if there is a conflict on _customer_id_ to execute a DO UPDATE statement.
+
+```
+INSERT INTO customers
+VALUES ('ALFKI', 'Alfreds Futterkiste Inc.', 'Maria Anders', 'Sales Representative', 'Obere Str. 57', 'Berlin', NULL, '12209', 'Germany', '030-0074321', '030-0076545') ON conflict (customer_id) DO
+UPDATE
+SET company_name = EXCLUDED.company_name;
+```
+
+_This statement should update one row_
+
