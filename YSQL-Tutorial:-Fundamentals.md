@@ -1155,7 +1155,7 @@ In this exercise we will drop the view we just created.
 DROP VIEW suppliers_by_id;
 ```
 
-**Dropping a View**
+**Create an Updatable View**
 
 In this exercise we will create an updatable view.
 
