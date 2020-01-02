@@ -1133,3 +1133,38 @@ SET company_name = EXCLUDED.company_name;
 
 _This statement should update one row_
 
+## VIEWS
+
+**Create a View*
+
+In this exercise we will create a view using data from the _products_ table.
+
+```
+CREATE VIEW suppliers_by_id AS
+SELECT product_id,
+       product_name,
+       supplier_id
+FROM products
+WHERE supplier_id > 5;
+```
+**Dropping a View*
+
+In this exercise we will drop the view we just created.
+
+```
+DROP VIEW suppliers_by_id;
+```
+
+**Dropping a View*
+
+In this exercise we will create an updatable view.
+
+```
+CREATE VIEW us_states_view AS
+SELECT *
+FROM us_states;
+
+DELETE
+FROM us_states_view
+WHERE state_id > 4;
+```
