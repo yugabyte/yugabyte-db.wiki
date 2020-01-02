@@ -1135,7 +1135,7 @@ _This statement should update one row_
 
 ## VIEWS
 
-**Create a View*
+**Create a View**
 
 In this exercise we will create a view using data from the _products_ table.
 
@@ -1147,7 +1147,7 @@ SELECT product_id,
 FROM products
 WHERE supplier_id > 5;
 ```
-**Dropping a View*
+**Dropping a View**
 
 In this exercise we will drop the view we just created.
 
@@ -1155,7 +1155,7 @@ In this exercise we will drop the view we just created.
 DROP VIEW suppliers_by_id;
 ```
 
-**Dropping a View*
+**Dropping a View**
 
 In this exercise we will create an updatable view.
 
