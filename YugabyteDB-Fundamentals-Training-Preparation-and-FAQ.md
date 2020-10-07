@@ -16,9 +16,11 @@ The simplest way to get up and running with YugabyteDB is to deploy just a singl
 
 ### Single Node Installation on Mac
 
-`$ wget https://downloads.yugabyte.com/yugabyte-2.3.2.0-darwin.tar.gz`
-`$ tar xvfz yugabyte-2.3.2.0-darwin.tar.gz && cd yugabyte-2.3.2.0/`
-`$ ./bin/yugabyted start`
+```
+$ wget https://downloads.yugabyte.com/yugabyte-2.3.2.0-darwin.tar.gz
+$ tar xvfz yugabyte-2.3.2.0-darwin.tar.gz && cd yugabyte-2.3.2.0/
+$ ./bin/yugabyted start
+```
 
 ### Single Node Installation on Linux
 
