@@ -1,5 +1,3 @@
-# YugabyteDB Fundamentals Training Preparation and FAQ
-
 Thanks again for registering for the upcoming “YugabyteDB Fundamentals” training class!
 
 Below you’ll find a list of prerequisites and FAQs to help you get the most out of the class.
