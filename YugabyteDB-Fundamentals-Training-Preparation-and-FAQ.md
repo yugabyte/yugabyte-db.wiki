@@ -8,7 +8,7 @@ YugabyteDB's Community Slack is the easiest and fastest way to get your question
 
 [https://www.yugabyte.com/slack](https://www.yugabyte.com/slack)
 
-...after introducing yourself on #introductions, please join the #training channel, this is where we discuss all things training and certification related.
+...after introducing yourself on **#introductions**, please join the **#training** channel, this is where we discuss all things training and certification related.
 
 ## Step 2: Install YugabyteDB
 
