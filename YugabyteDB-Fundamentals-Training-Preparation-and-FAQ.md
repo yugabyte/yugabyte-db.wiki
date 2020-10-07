@@ -105,7 +105,7 @@ For example TablePlus, pgAdmin, DBeaver, SQLPad, IntelliJ and many more tools ca
 
 ### I am stuck or have a question. Where can I get help?
 
-Join the #training channel on the YugabyteDB Community Slack and we can help.
+Join the #training channel on the [https://www.yugabyte.com/slack](https://www.yugabyte.com/slack) and we can help.
 
 ### How can I prepare for the exam?
 
