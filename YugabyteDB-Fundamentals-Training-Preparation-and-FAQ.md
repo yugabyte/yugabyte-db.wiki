@@ -78,11 +78,11 @@ Now, change to the northwind database.
 
 `\c northwind`
 
-Finally, execute the two sql scripts.
+Finally, execute the two sql scripts based on where you installed YugabyteDB. For example:
 
 ```
-\i /Users/jguerrero/yugabyte-2.3.0.0/share/northwind_ddl.sql
-\i /Users/jguerrero/yugabyte-2.3.0.0/share/northwind_data.sql
+\i ~/yugabyte-2.3.0.0/share/northwind_ddl.sql
+\i ~/yugabyte-2.3.0.0/share/northwind_data.sql
 ```
 
 Verify that you now have the northwind tables and that they are loaded up with data.
