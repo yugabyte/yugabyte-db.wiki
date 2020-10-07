@@ -18,15 +18,20 @@ The simplest way to get up and running with YugabyteDB is to deploy just a singl
 
 ```
 $ wget https://downloads.yugabyte.com/yugabyte-2.3.2.0-darwin.tar.gz
+
 $ tar xvfz yugabyte-2.3.2.0-darwin.tar.gz && cd yugabyte-2.3.2.0/
+
 $ ./bin/yugabyted start
 ```
 
 ### Single Node Installation on Linux
 ```
 $ wget https://downloads.yugabyte.com/yugabyte-2.3.0.0-linux.tar.gz
+
 $ tar xvfz yugabyte-2.3.0.0-linux.tar.gz && cd yugabyte-2.3.0.0/
+
 $ ./bin/post_install.sh
+
 $ ./bin/yugabyted start
 ```
 
@@ -39,7 +44,9 @@ For more detailed instructions check out:
 If you’d like to try your hands at 3 node cluster running locally on your Mac, run the following commands:
 ```
 $ wget https://downloads.yugabyte.com/yugabyte-2.3.2.0-darwin.tar.gz
+
 $ tar xvfz yugabyte-2.3.2.0-darwin.tar.gz && cd yugabyte-2.3.2.0/
+
 $ ./bin/yb-ctl --rf 3 create
 ```
 
