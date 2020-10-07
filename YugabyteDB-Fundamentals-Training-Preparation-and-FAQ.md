@@ -107,6 +107,10 @@ For example TablePlus, pgAdmin, DBeaver, SQLPad, IntelliJ and many more tools ca
 
 Join the #training channel on the [https://www.yugabyte.com/slack](https://www.yugabyte.com/slack) and we can help.
 
+### In what format will the class be delivered?
+
+The class will be delivered over Zoom using a combination of slides and demos. All the exercises demonstrated can be performed offline on your own local installation of YugabyteDB. You can chat with us during the class in the #training channel of the [https://www.yugabyte.com/slack](https://www.yugabyte.com/slack).
+
 ### How can I prepare for the exam?
 
 At the conclusion of the training session, all participants will be emailed a study guide.
