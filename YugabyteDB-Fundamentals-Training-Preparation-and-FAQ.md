@@ -23,11 +23,12 @@ $ ./bin/yugabyted start
 ```
 
 ### Single Node Installation on Linux
-
-`$ wget https://downloads.yugabyte.com/yugabyte-2.3.0.0-linux.tar.gz`
-`$ tar xvfz yugabyte-2.3.0.0-linux.tar.gz && cd yugabyte-2.3.0.0/`
-`$ ./bin/post_install.sh`
-`$ ./bin/yugabyted start`
+```
+$ wget https://downloads.yugabyte.com/yugabyte-2.3.0.0-linux.tar.gz
+$ tar xvfz yugabyte-2.3.0.0-linux.tar.gz && cd yugabyte-2.3.0.0/
+$ ./bin/post_install.sh
+$ ./bin/yugabyted start
+```
 
 For more detailed instructions check out:
 
@@ -36,10 +37,11 @@ For more detailed instructions check out:
 ### 3 Node Local Cluster Installation on Mac
 
 If you’d like to try your hands at 3 node cluster running locally on your Mac, run the following commands:
-
-`$ wget https://downloads.yugabyte.com/yugabyte-2.3.2.0-darwin.tar.gz`
-`$ tar xvfz yugabyte-2.3.2.0-darwin.tar.gz && cd yugabyte-2.3.2.0/`
-`$ ./bin/yb-ctl --rf 3 create`
+```
+$ wget https://downloads.yugabyte.com/yugabyte-2.3.2.0-darwin.tar.gz
+$ tar xvfz yugabyte-2.3.2.0-darwin.tar.gz && cd yugabyte-2.3.2.0/
+$ ./bin/yb-ctl --rf 3 create
+```
 
 For more detailed instructions and prerequisites like the necessary ulimit settings and required loopback addresses for local, multi-node installs, check out:
 
@@ -53,16 +55,20 @@ Many of the examples in the class will make use of the [Northwind](https://docs.
 
 In the share directory you should see several *.sql files. The two files we’ll need to execute are:
 
+```
 northwind_data.sql
 northwind_ddl.sql
+```
 
 To execute these files, the process is identical to how you would do it in PostgreSQL. First, let’s get to a YSQL command prompt.
 
-`./bin/ysqlsh`
-`ysqlsh (11.2-YB-2.3.0.0-b0)`
-`Type "help" for help.`
+```
+./bin/ysqlsh
+ysqlsh (11.2-YB-2.3.0.0-b0)
+Type "help" for help.
 
-`yugabyte=# `
+yugabyte=#
+```
 
 Next let’s create the northwind database. Again the process is identical to PostgreSQL.
 
@@ -74,9 +80,10 @@ Now, change to the northwind database.
 
 Finally, execute the two sql scripts.
 
-`\i /Users/jguerrero/yugabyte-2.3.0.0/share/northwind_ddl.sql`
-
-`\i /Users/jguerrero/yugabyte-2.3.0.0/share/northwind_data.sql`
+```
+\i /Users/jguerrero/yugabyte-2.3.0.0/share/northwind_ddl.sql
+\i /Users/jguerrero/yugabyte-2.3.0.0/share/northwind_data.sql
+```
 
 Verify that you now have the northwind tables and that they are loaded up with data.
 
