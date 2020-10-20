@@ -14,6 +14,8 @@ YugabyteDB's Community Slack is the easiest and fastest way to get your question
 
 The simplest way to get up and running with YugabyteDB is to deploy just a single node.
 
+**Note:** Make sure you have a current version of wget.
+
 ### Single Node Installation on Mac
 
 ```
@@ -34,6 +36,11 @@ $ ./bin/post_install.sh
 
 $ ./bin/yugabyted start
 ```
+
+You should now be able to access the basic web admin UIs. (Assuming other applications are not already using those ports.)
+
+* YB-Master Admin UI is available at http://127.0.0.1:7000
+* YB-TServer Admin UI is available at http://127.0.0.1:9000
 
 For more detailed instructions check out:
 
