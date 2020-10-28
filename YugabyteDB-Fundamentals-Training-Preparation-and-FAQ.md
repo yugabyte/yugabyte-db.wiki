@@ -2,7 +2,11 @@ Thanks again for registering for the upcoming “YugabyteDB Fundamentals” trai
 
 Below you’ll find a list of prerequisites and FAQs to help you get the most out of the class.
 
-## Step 1: Join the Yugabyte Community Slack Channel
+## Step 1: Register for the course on Zoom:
+
+[https://yugabyte.zoom.us/webinar/register/WN_2Vg_BVjXRiyeXEBQckmk6Q](https://yugabyte.zoom.us/webinar/register/WN_2Vg_BVjXRiyeXEBQckmk6Q)
+
+## Step 2: Join the Yugabyte Community Slack Channel
 
 YugabyteDB's Community Slack is the easiest and fastest way to get your questions answered about requirements, installation, class content, exam preparation and certification. Register here:
 
@@ -10,7 +14,7 @@ YugabyteDB's Community Slack is the easiest and fastest way to get your question
 
 ...after introducing yourself on **#introductions**, please join the **#training** channel, this is where we discuss all things training and certification related.
 
-## Step 2: Install YugabyteDB
+## Step 3: Install YugabyteDB
 
 The simplest way to get up and running with YugabyteDB is to deploy just a single node.
 
@@ -61,7 +65,7 @@ For more detailed instructions and prerequisites like the necessary ulimit setti
 
 [https://docs.yugabyte.com/latest/quick-start/](https://docs.yugabyte.com/latest/quick-start/)
 
-## Step 3: Install the Northwind Sample Database
+## Step 4: Install the Northwind Sample Database
 
 Many of the examples in the class will make use of the [Northwind](https://docs.yugabyte.com/latest/sample-data/northwind/) sample database. To install it, navigate to your YugabyteDB install directory. For example:
 
@@ -107,7 +111,7 @@ and
 
 `SELECT customer_id, order_id, shipped_date FROM orders LIMIT 10;`
 
-## Step 4: Configure an Administration Tool (Optional)
+## Step 5: Configure an Administration Tool (Optional)
 
 Graphical database administration tools make it a lot easier to navigate a database and its structure, write queries and examine the results. In general, if your favorite administration tool supports PostgreSQL, then it will support YugabyteDB. Why? Because YugabyteDB is PostgreSQL compatible and as such, the PostgreSQL drivers can be used to connect to YugabyteDB. 
 
