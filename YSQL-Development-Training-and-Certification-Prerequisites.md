@@ -4,7 +4,7 @@ Below you’ll find a list of prerequisites and FAQs to help you get the most ou
 
 ## Step 1: Register for the course on Zoom:
 
-[https://yugabyte.zoom.us/webinar/register/WN_ktw1STbkQoiW3-KAPOIbfg]https://yugabyte.zoom.us/webinar/register/WN_ktw1STbkQoiW3-KAPOIbfg)
+https://yugabyte.zoom.us/webinar/register/WN_ktw1STbkQoiW3-KAPOIbfg
 
 ## Step 2: Join the Yugabyte Community Slack Channel
 
